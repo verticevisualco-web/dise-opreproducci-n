@@ -26,7 +26,7 @@
   "resumen_vivo": "En Los Santos, Santander, Ramiro, tabacalero de 55 años, trabaja solo la finca que se niega a vender y guarda cargado el celular con el que, hace diez años, dejó sonar la última llamada de su hermano Julián, muerto esa noche en la vía al cañón. Cuando la hija de Julián, Lucía, duda si vender su mitad, el celular suena con el nombre del muerto. Es Lucía, que lo obliga a decir por primera vez lo que calló. Suspenso contenido, sin sobrenatural: culpa, lluvia, caney y silencio.",
   "skills": {
     "s01_sinopsis": {
-      "estado": "aprobado",
+      "estado": "desactualizado",
       "version": "v2",
       "archivo": "01_sinopsis/final.md",
       "puntuacion_gate": 4.4,
@@ -67,10 +67,11 @@
           "La tierra y la sombra (César Acevedo, 2015)"
         ],
         "imagen_central": "Ramiro y Lucía ensartan tabaco juntos al amanecer en el caney mientras el celular apagado queda en la lata."
-      }
+      },
+      "nota": "v3 en revisión (cambios aprobados por el autor; pendiente de confirmar texto)"
     },
     "s02_personajes": {
-      "estado": "aprobado",
+      "estado": "desactualizado",
       "version": "v1",
       "archivo": "02_personajes/final.md",
       "puntuacion_gate": 4.5,
@@ -121,13 +122,14 @@
         "contradictorio": "La mentira",
         "negacion_de_la_negacion": "El autoengaño",
         "alcance_en_esta_obra": "Contradictorio"
-      }
+      },
+      "nota": "v2 en revisión (cambios aprobados por el autor)"
     },
     "s03_historia": {
       "estado": "en_revision",
-      "version": "v1",
-      "archivo": "03_historia/v1.md",
-      "puntuacion_gate": 4.6
+      "version": "v2",
+      "archivo": "03_historia/v2.md",
+      "puntuacion_gate": 4.9
     }
   },
   "continuidad": []

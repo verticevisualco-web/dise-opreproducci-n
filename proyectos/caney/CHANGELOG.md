@@ -10,3 +10,6 @@
 | 2026-12-01 | S01 | v2 | APROBADA → final.md | El autor pide pasar a S03 | autor |
 | 2026-12-01 | S02 | v1 | APROBADA → final.md | El autor pide pasar a S03 | autor |
 | 2026-12-01 | S03 | v1 | Escaleta de 10 escenas (~16:30) en revisión; propone mover el recuerdo tras la primera llamada | Gate 4,6 · 20/20 | pendiente |
+| 2026-12-01 | S03 | v2 | Escaleta potenciada: recuerdo tras la 1.ª llamada, revelación de Efraín, confesión ampliada, tormenta que amaina, dos teléfonos en la lata | Gate 4,9 · aprobado en contenido por el autor | pendiente texto |
+| 2026-12-01 | S01 | v3 | Sinopsis alineada con S03 v2; una página verificada (334 palabras) | Gate 4,9 | pendiente texto |
+| 2026-12-01 | S02 | v2 | Efraín sabe que Julián no firmó; crisis ampliada; imagen final | — | pendiente texto |

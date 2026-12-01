@@ -35,7 +35,7 @@ Hay cuatro personajes con nombre. Cada uno ilumina una cara distinta de Ramiro:
 
 **Su contradicción.** Guarda todo (la tierra, el celular, el silencio) y con eso pierde lo que quiere guardar.
 
-**Su recorrido.** Empieza ensartando solo y revisando la batería del celular de la lata. La visita de Don Efraín endurece su silencio. El celular suena con el nombre de Julián: no contesta dos veces y contesta a la tercera. Oye «Ábrame, que soy yo» y sale hacia la curva que lleva diez años esquivando. Ante la pregunta de Lucía, la decisión más difícil: empieza a mentir, se detiene y dice la verdad. Termina ensartando junto a ella y apaga el celular. No se convierte en otro hombre: dice una sola frase y deja de cargar una batería.
+**Su recorrido.** Empieza ensartando solo y revisando la batería del celular de la lata. La visita de Don Efraín endurece su silencio. El celular suena con el nombre de Julián: no contesta dos veces y contesta a la tercera. Oye «Ábrame, que soy yo» y sale hacia la curva que lleva diez años esquivando. Ante la pregunta de Lucía, la decisión más difícil: empieza a mentir, se detiene y dice la verdad, incluida la que puede costarle la finca: que Julián quería vender por ella. Termina ensartando junto a ella; Lucía deja el teléfono de su papá en la lata, junto al suyo, y él apaga el suyo. No se convierte en otro hombre: dice una sola frase y deja de cargar una batería.
 
 **Cómo se ve y se oye.**
 
@@ -99,6 +99,8 @@ Hay cuatro personajes con nombre. Cada uno ilumina una cara distinta de Ramiro:
 **Quién es.** Un vecino, no un forastero. Fue tabacalero, vendió hace años y prosperó con lotes de recreo en la Mesa de los Santos. Lleva diez años detrás de la finca de los hermanos. Cree de verdad que ayuda: «Yo vendí, y míreme».
 
 **Lo que quiere.** Comprar la finca, o al menos la mitad de Lucía.
+
+**Lo que sabe.** La noche en que murió, Julián salió de su casa sin firmar: dijo que primero hablaba con su hermano. Efraín lo usa para presionar a Ramiro.
 
 **Su contradicción.** Compra tierra para que otros descansen en ella y él no ha vuelto a sembrar. Extraña la hoja.
 
