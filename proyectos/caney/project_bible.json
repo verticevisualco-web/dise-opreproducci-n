@@ -27,9 +27,9 @@
   "skills": {
     "s01_sinopsis": {
       "estado": "aprobado",
-      "version": "v1",
+      "version": "v2",
       "archivo": "01_sinopsis/final.md",
-      "puntuacion_gate": 4.3,
+      "puntuacion_gate": 4.4,
       "fecha_aprobacion": "2026-12-01",
       "aprobado_por": "autor",
       "logline": "Diez años después de dejar sonar la última llamada de su hermano, la noche en que este murió en la vía al cañón, un tabacalero de Los Santos que se niega a vender su finca recibe una llamada con el nombre de Julián en la pantalla.",
@@ -50,7 +50,7 @@
       "gancho_ironia": "El celular que Ramiro mantiene cargado diez años para una llamada que ya no puede llegar suena, y contestarlo lo obliga a decir lo que nunca dijo.",
       "angulo_original": "Es como una historia de llamadas de un muerto, pero quien llama es la heredera, que usa la voz del pasado para decidir el futuro de la tierra.",
       "sinopsis_corta": "En la Mesa de Los Santos, Ramiro ensarta tabaco solo en el caney de la finca que se niega a vender. En una lata guarda un celular viejo, siempre cargado: el de la noche en que su hermano Julián lo llamó y él lo dejó sonar. Esa noche Julián se salió de la vía al cañón. Diez años después, mientras un comprador de tierras ronda la finca y la hija de Julián duda si vender su mitad, una tormenta corta la luz y el celular de la lata suena. En la pantalla dice «Julián».",
-      "sinopsis_larga": "En Los Santos, Santander, sobre el cañón del Chicamocha, Ramiro, un tabacalero de cincuenta y cinco años, ensarta solo las hojas de la cosecha en el caney de la finca que heredó con su hermano y que se niega a vender. Antes de empezar abre una lata, saca un celular viejo de botones, comprueba que tenga batería y lo vuelve a guardar.\n\nDiez años antes, Julián, el hermano menor, quiere venderle la finca a Don Efraín, un comprador de tierras. Ramiro se niega y Julián se va furioso en la moto. Esa noche el celular vibra sobre la mesa: «Julián». Ramiro lo mira y lo deja sonar. Al amanecer lo encuentran: se salió de la vía al cañón. Nadie sabe de la llamada.\n\nEn el presente, Don Efraín, que lleva diez años detrás de la finca, vuelve con la misma oferta. Ya habló con Lucía, la hija de Julián, dueña de la otra mitad, y ella está pensando en vender. Ramiro lo echa.\n\nEsa noche una tormenta corta la luz y el celular de la lata suena: «Julián». Ramiro no contesta. Vuelve a sonar. El caney cruje y las hojas colgadas se mecen con el viento. A la tercera, contesta: una respiración, el viento de la carretera y una frase que solo decía Julián. La llamada se corta. Ramiro sale bajo la lluvia hacia la curva de Julián.\n\nEn la curva se acerca la luz de una moto. Es Lucía, con la chaqueta de su papá. Recuperó la línea de Julián y le muestra el teléfono de esa noche: la última llamada, a Ramiro, sin respuesta. Llamó desde ahí, antes de decidir si vende su mitad.\n\n«¿Por qué no contestó?», le pregunta. Por primera vez, Ramiro lo dice en voz alta: vio la llamada y la dejó sonar, por rabia y por orgullo.\n\nAl amanecer, Lucía y Ramiro ensartan tabaco juntos, en silencio. Ramiro saca el celular de la lata, lo apaga y lo deja ahí. Lucía no dice si va a vender. Ramiro ya no ensarta solo.",
+      "sinopsis_larga": "En Los Santos, Santander, sobre el cañón del Chicamocha, Ramiro, un tabacalero de cincuenta y cinco años, ensarta solo las hojas de la cosecha en el caney de la finca que heredó con su hermano y que se niega a vender. Antes de empezar abre una lata, saca un celular viejo de botones, comprueba que tenga batería y lo vuelve a guardar.\n\nDiez años antes, Julián, el hermano menor, quiere venderle la finca a Don Efraín, un vecino que cambió el tabaco por lotes de recreo, para pagarle el estudio a su hija. Ramiro se niega y Julián se va furioso en la moto. Esa noche el celular vibra sobre la mesa: «Julián». Ramiro lo deja sonar. Al amanecer lo encuentran: se salió de la vía al cañón. Nadie sabe de la llamada.\n\nHoy, Don Efraín vuelve con la misma oferta. Ya habló con Lucía, la hija de Julián, dueña de la otra mitad, y ella está pensando en vender. Ramiro lo echa.\n\nDe noche, una tormenta corta la luz y el celular de la lata suena: «Julián». No contesta. Vuelve a sonar. El caney cruje y las hojas colgadas se mecen con el viento. A la tercera, contesta: una respiración, la lluvia y la frase con la que Julián llegaba de noche: «Ábrame, que soy yo». La llamada se corta. Ramiro sale hacia la curva que lleva diez años esquivando.\n\nEn la curva se acerca la luz de una moto. Es Lucía, con la chaqueta de su papá. Nunca dejó de pagar la línea de Julián, y le muestra el teléfono de esa noche: la última llamada, a Ramiro, sin respuesta. Llamó desde ahí, antes de decidir si vende su mitad.\n\n«¿Por qué no contestó?», le pregunta. Ramiro empieza a decir que esa noche dormía. Se calla. Y por primera vez dice en voz alta el nombre de su hermano y la verdad: vio la llamada y la dejó sonar, por rabia y por orgullo.\n\nAl amanecer, Lucía y Ramiro ensartan tabaco juntos, en silencio. Ramiro saca el celular de la lata, lo apaga y lo deja ahí. Lucía no dice si va a vender. Ramiro ya no ensarta solo.",
       "tono": {
         "registro": "Suspenso contenido de raíz realista",
         "es": [
@@ -70,14 +70,64 @@
       }
     },
     "s02_personajes": {
-      "estado": "en_revision",
+      "estado": "aprobado",
       "version": "v1",
-      "archivo": "02_personajes/v1.md",
-      "puntuacion_gate": 4.5
+      "archivo": "02_personajes/final.md",
+      "puntuacion_gate": 4.5,
+      "fecha_aprobacion": "2026-12-01",
+      "aprobado_por": "autor",
+      "elenco": [
+        {
+          "nombre": "Ramiro",
+          "nivel": "protagonista",
+          "deseo": "Que la finca no se venda.",
+          "necesidad": "Decir en voz alta lo que calló y dejar de custodiar la tierra solo.",
+          "mentira": "Lo que uno no dice, no se lo pueden quitar.",
+          "arco": {
+            "inicio": "Ensarta solo; revisa la batería del celular.",
+            "escalones": [
+              "Echa a Efraín",
+              "No contesta dos veces; contesta a la tercera",
+              "Va a la curva que esquiva"
+            ],
+            "crisis": "Mentir o decir la verdad ante Lucía",
+            "final": "Ensarta con Lucía; apaga el celular",
+            "tipo": "comportamiento",
+            "grado": "moderado"
+          }
+        },
+        {
+          "nombre": "Lucía",
+          "nivel": "antagonista",
+          "deseo": "Saber por qué Ramiro no contestó antes de decidir si vende.",
+          "necesidad": "No heredar el rencor.",
+          "mentira": "Si nadie me dice la verdad, es porque nadie me tiene en cuenta."
+        },
+        {
+          "nombre": "Julián",
+          "nivel": "secundario",
+          "deseo": "Vender para pagar el estudio de Lucía.",
+          "voz": "«Ábrame, que soy yo.»"
+        },
+        {
+          "nombre": "Don Efraín",
+          "nivel": "secundario",
+          "deseo": "Comprar la finca o la mitad de Lucía."
+        }
+      ],
+      "antagonismo": {
+        "valor_en_juego": "La verdad entre familia",
+        "contrario": "El silencio",
+        "contradictorio": "La mentira",
+        "negacion_de_la_negacion": "El autoengaño",
+        "alcance_en_esta_obra": "Contradictorio"
+      }
     },
     "s03_historia": {
-      "estado": "vacio",
-      "version": "v0"
+      "estado": "en_revision",
+      "version": "v1",
+      "archivo": "03_historia/v1.md",
+      "puntuacion_gate": 4.6
     }
   },
   "continuidad": []

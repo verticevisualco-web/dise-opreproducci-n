@@ -38,9 +38,14 @@ Esta lista **crece con cada prueba real**.
 - La estrategia de interés no cambia en toda la obra.
 - Hay más locaciones o escenas nocturnas de las que admite la ficha de producción.
 - La crisis y el clímax ocurren en lugares distintos sin un puente de tensión.
+- **Recuerdo en orden cronológico antes del gancho.** Pasa a menudo cuando el brief del autor está escrito en orden cronológico: el flashback se coloca antes del incidente y retrasa el gancho con exposición. Hay que moverlo a cuando el público *ya quiere saber*. (Hallado en *Caney*.)
+- **Pinza antes del primer plot point.** En Field, las pinzas sostienen las mitades del Acto II. Una escena que siembra en el Acto I es una *siembra*, no una pinza. (Hallado en *Caney*, autoiteración.)
+- **Incidente en dos tiempos en formato corto** (montaje y resultado separados). Es aceptable si los une una siembra y la distancia no supera ~15 % de la duración. Hay que declararlo. (Hallado en *Caney*.)
 
 ## Registro de nuevos hallazgos
 
 | Fecha | Proyecto | Fallo detectado | Alternativa adoptada |
 |---|---|---|---|
-| | | | |
+| 2026-12-01 | Caney | Recuerdo cronológico antes del gancho (brief) | Recuerdo dramatizado tras la primera llamada sin respuesta |
+| 2026-12-01 | Caney | Pinza ubicada en el Acto I | Pinza 1 = recuerdo (Acto II-a); escena 3 = siembra |
+| 2026-12-01 | Caney | Incidente en dos tiempos (escenas 2 y 4) | Declarado y unido por una siembra (escena 3) |
