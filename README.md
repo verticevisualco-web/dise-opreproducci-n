@@ -44,7 +44,7 @@ Sistema modular para desarrollar proyectos audiovisuales (cortos de festival, pi
 | # | Skill | Estado |
 |---|---|---|
 | 01 | Sinopsis y Premisa | **v0.3 — especificada + 2 documentos del usuario (redacción y sinopsis dramatúrgica); pendiente de prueba con caso real** |
-| 02 | Diseño de Personajes | Alcance definido, pendiente de desarrollo |
+| 02 | Diseño de Personajes | **v0.1 — especificada (5 pilares + arquetipos, 8 documentos base); pendiente de prueba con caso real** |
 | 03 | Arquitectura de Historia | Alcance definido, pendiente de desarrollo |
 
 ## Ciclo de construcción de cada skill
