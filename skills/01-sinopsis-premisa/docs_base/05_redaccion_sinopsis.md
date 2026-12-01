@@ -21,8 +21,8 @@ Si la sinopsis empieza a describir escena por escena, está invadiendo la Skill 
 | R1 | **Extensión:** una página como máximo. | Largo/serie: 400–550 palabras. Corto: 200–400. Spot: 80–150. Por encima del máximo = falla. |
 | R2 | **Tiempo y persona:** presente, tercera persona. | Ningún verbo narrativo en pasado ni "nosotros/tú". |
 | R3 | **Tono y voz de la obra:** la sinopsis se lee en el mismo registro que tendrá el guion (una comedia se lee con ritmo cómico; un thriller, tenso). | Leer un párrafo al azar: ¿se reconoce la declaración de tono sin verla? |
-| R4 | **Presentación de personajes:** cada personaje nombrado entra con algo único (rasgo físico o idiosincrasia) y el lector sabe **quién es, qué quiere y por qué lo quiere**. | Para cada nombre: ¿rasgo + deseo + motivo en ≤ 2 frases de su entrada? |
-| R5 | **Diálogo:** permitido y recomendado en **ráfagas cortas** para dar color; nunca párrafos de diálogo. | Máx. 1–3 citas, cada una ≤ 15 palabras. |
+| R4 | **Presentación de personajes:** cada personaje nombrado entra con algo único (rasgo físico o idiosincrasia) y el lector sabe **quién es, qué quiere y por qué lo quiere**. | Para cada nombre: ¿rasgo + deseo + motivo en ≤ 2 frases de su entrada? El rasgo y el motivo se dan como **hecho visible o acción**, no como explicación psicológica del narrador (doc 06 F3). |
+| R5 | **Diálogo:** permitido y recomendado en **ráfagas cortas** para dar color; nunca párrafos de diálogo. | Máx. 1–3 citas, cada una ≤ 15 palabras. Cada cita es **acción verbal** (pide, miente, amenaza, se niega), nunca información para el público (doc 06 §5). |
 | R6 | **Final:** se cuenta. No es un tráiler; no se guardan secretos. | La última parte responde la pregunta dramática de forma explícita. |
 | R7 | **Unidad activa al inicio:** desde el primer párrafo queda claro qué quiere el protagonista y qué está haciendo al respecto. | El deseo y la primera acción aparecen antes de la palabra 80. |
 | R8 | **Causalidad:** cada punto principal se conecta con el anterior por **"por lo tanto"** o **"pero"**, nunca por "y entonces". | Cadena de causalidad (§3) sin eslabones "y entonces". |

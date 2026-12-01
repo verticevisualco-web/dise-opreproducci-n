@@ -28,6 +28,11 @@ Esta lista **crece con cada prueba real**: cuando una iteración revele un clich
 - Párrafos de diálogo transcrito; citas largas.
 - Apertura en calma con el mundo descrito antes de saber qué quiere el protagonista.
 - Medio resumido en una frase ("tras muchas dificultades…") y final desarrollado en detalle.
+- Anticipaciones de narrador: "sin saber que…", "lo que aún no sabe es que…", "esa noche cambiaría todo".
+- Retrospección narrada: "años atrás, su padre la había abandonado…" (el pasado debe aparecer como presente dramático).
+- Sumarios temporales: "durante los meses siguientes, poco a poco…".
+- Diálogo expositivo: dos personajes se cuentan lo que ambos ya saben (narrador encubierto en dos voces).
+- Explicar la psicología del personaje en vez de mostrar el acto que la revela ("se siente culpable porque…").
 
 ### En piezas de marca
 - El producto resuelve el conflicto emocional por arte de magia.

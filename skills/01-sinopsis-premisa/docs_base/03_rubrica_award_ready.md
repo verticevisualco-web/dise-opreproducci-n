@@ -32,7 +32,7 @@ Puntuar con honestidad: un 5 requiere poder citar la frase o imagen exacta que l
 
 Puntúa solo C1, C3, C4, C5 y C10 (1–5). Desempate: C4.
 
-## 4. Checklist obligatorio (16 checks)
+## 4. Checklist obligatorio (22 checks)
 
 - [ ] La logline tiene protagonista con rasgo, deseo concreto, oposición y apuesta.
 - [ ] El deseo es filmable (se puede ver si se consigue).
@@ -53,12 +53,20 @@ Puntúa solo C1, C3, C4, C5 y C10 (1–5). Desempate: C4.
 - [ ] La cadena causal no contiene eslabones "y entonces" (R8).
 - [ ] El medio ocupa ~50 % y el final supera en intensidad a la apertura; sin editorializar ni marketing (R9, P3–P5).
 
+**Naturaleza dramatúrgica de la sinopsis larga (doc 06):**
+- [ ] Se lee como obra que ocurre, no como sumario: narración simultánea, sin anticipaciones, sin retrospección narrada ni sumarios temporales (§1–2).
+- [ ] Sin narrador encubierto: los personajes se revelan por actos e interacciones; ninguna cita es exposición (F3, §5).
+- [ ] Cada punto de la cadena causal es objetivo (se ve), progresivo (escala) y significativo (cambia algo) (F4).
+- [ ] Cada párrafo contiene al menos una imagen filmable y no hay adjetivación literaria (F2).
+- [ ] Al menos 2 momentos clave con un significante no verbal: sonido, silencio, música o transformación visual (F1, §4).
+- [ ] Preserva lo vivo de la chispa y conduce a la idea controladora (fidelidad a la Idea-base, §6).
+
 ## 5. Informe de gate (formato)
 
 ```
 GATE S01 · vN
 C1 4 · C2 5 · C3 3 · ... · Media 4,2
-Checklist: 16/16
+Checklist: 22/22
 Lugares comunes detectados: ninguno | <lista + justificación>
 Veredicto: APROBABLE | ITERAR | ESCALAR AL HUMANO
 Notas accionables (si itera):

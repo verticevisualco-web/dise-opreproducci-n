@@ -1,6 +1,6 @@
 ---
 name: sinopsis-premisa
-version: 0.2.0
+version: 0.3.0
 estado: especificada — pendiente de prueba con caso real
 description: Transforma una chispa, tema o brief en el núcleo dramático de un proyecto audiovisual (premisa, conflicto central, apuesta, ángulo original y tono) y entrega logline, sinopsis corta, sinopsis larga y declaración de tono con estándar de festival o producción comercial. Úsala cuando haya una idea inicial y una Ficha de Proyecto, antes de desarrollar personajes o estructura.
 depende_de: [ficha_proyecto]
@@ -11,6 +11,7 @@ docs_base:
   - docs_base/03_rubrica_award_ready.md
   - docs_base/04_lugares_comunes.md
   - docs_base/05_redaccion_sinopsis.md
+  - docs_base/06_sinopsis_dramaturgica.md
 plantilla_salida: plantillas/salida_sinopsis.md
 ---
 
@@ -93,6 +94,14 @@ Reglas de redacción de la sinopsis larga (detalle en `05_redaccion_sinopsis.md`
 - Medio con carne (~50 % de la extensión); empieza grande, termina más grande; el final se cuenta y ata los cabos.
 - Sin editorializar, sin marketing, sin detalle literario, cero clichés de `04_lugares_comunes.md`.
 
+Naturaleza dramatúrgica de la sinopsis larga (detalle en `06_sinopsis_dramaturgica.md`, F1–F4):
+- Es el **primer tratamiento**, no un sumario: **narración simultánea con la historia**, sin anticipaciones ("sin saber que…"), sin retrospección narrada ni sumarios temporales.
+- **Sin narrador**, ni explícito ni encubierto: los personajes se revelan por sus actos e interacciones; las citas son acción verbal, nunca exposición.
+- Hechos convertidos en **acontecimientos objetivos, progresivos y significativos**.
+- **Visualizada:** en los momentos clave, al menos 2 significantes no verbales (sonido, silencio, música, transformación visual).
+- **Fiel a la Idea-base:** preserva lo vivo del Paso 1 y conduce a la idea controladora.
+- Si la chispa es un texto narrativo, aplicar el modo adaptación (doc 06 §7).
+
 ### Paso 8 · Autoevaluación (Award-Ready Gate)
 Aplica la rúbrica completa y el checklist. Reporta puntuaciones honestas; si algo no pasa, itera tú mismo una vez antes de entregar e indica qué cambiaste.
 
@@ -104,7 +113,7 @@ Siempre la estructura de `plantillas/salida_sinopsis.md`: bloque YAML (para el B
 
 Aprobación recomendada si **todas** se cumplen:
 - Ningún criterio de la rúbrica < 3; media ≥ 4,0.
-- Los 16 checks obligatorios del checklist en ✅.
+- Los 22 checks obligatorios del checklist en ✅.
 - Cero lugares comunes de la lista roja sin justificación explícita.
 
 Detalle en `docs_base/03_rubrica_award_ready.md`.

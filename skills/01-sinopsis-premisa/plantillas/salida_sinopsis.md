@@ -35,6 +35,7 @@ tono:
 - **Origen:** <imagen | situación | personaje | tema | pregunta | mundo | marca>
 - **Lo vivo (no se pierde):** <una línea>
 - **Punto ciego a compensar:** <una línea>
+- **Texto de origen (solo adaptación):** <obra · funciones del narrador reemplazadas>
 
 ## 1. Núcleo dramático
 - **Pregunta dramática:**
@@ -83,6 +84,7 @@ tono:
 <≤ 1 página (largo/serie 400–550 palabras · corto 200–400 · spot 80–150). Presente, 3.ª persona, en la voz de la obra. Primer párrafo = unidad activa. Personajes con rasgo + deseo + porqué. Ráfagas de diálogo opcionales. Medio ~50 %. Final contado.>
 
 `Extensión: ___ palabras · Personajes nombrados: ___`
+`Momentos con significante no verbal: <momento → sonido/silencio/música/visual>, <…>`
 
 ## 8. Declaración de tono
 - **Registro:** <posición en los 5 ejes>
@@ -101,7 +103,7 @@ tono:
 ## 10. Informe Award-Ready Gate
 ```
 C1 _ · C2 _ · C3 _ · C4 _ · C5 _ · C6 _ · C7 _ · C8 _ · C9 _ · C10 _ [· C11 _] · Media _
-Checklist: _/16
+Checklist: _/22
 Lugares comunes: 
 Veredicto: 
 ```
