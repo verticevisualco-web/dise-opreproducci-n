@@ -45,7 +45,7 @@ Sistema modular para desarrollar proyectos audiovisuales (cortos de festival, pi
 |---|---|---|
 | 01 | Sinopsis y Premisa | **v0.3 — especificada + 2 documentos del usuario (redacción y sinopsis dramatúrgica); pendiente de prueba con caso real** |
 | 02 | Diseño de Personajes | **v0.2 — especificada y probada con *Caney* (v1 en revisión)** |
-| 03 | Arquitectura de Historia | Alcance definido, pendiente de desarrollo |
+| 03 | Arquitectura de Historia | **v0.1 — especificada (McKee + Field, 8 documentos base); pendiente de prueba con caso real** |
 
 ## Ciclo de construcción de cada skill
 

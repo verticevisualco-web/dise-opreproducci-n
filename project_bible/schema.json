@@ -403,7 +403,283 @@
           }
         },
         "s03_historia": {
-          "$ref": "#/$defs/registro_skill"
+          "allOf": [
+            {
+              "$ref": "#/$defs/registro_skill"
+            }
+          ],
+          "properties": {
+            "forma": {
+              "enum": [
+                "arquitrama",
+                "minitrama",
+                "antitrama"
+              ]
+            },
+            "final_tipo": {
+              "enum": [
+                "cerrado",
+                "abierto"
+              ]
+            },
+            "actos": {
+              "type": "integer"
+            },
+            "columna_vertebral": {
+              "type": "string"
+            },
+            "pregunta_dramatica": {
+              "type": "string"
+            },
+            "escena_obligatoria": {
+              "type": "string"
+            },
+            "anclajes": {
+              "type": "object",
+              "properties": {
+                "imagen_apertura": {
+                  "type": "object",
+                  "properties": {
+                    "escena": {
+                      "type": "integer"
+                    },
+                    "min": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "incidente_incitador": {
+                  "type": "object",
+                  "properties": {
+                    "escena": {
+                      "type": "integer"
+                    },
+                    "min": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "plot_point_1": {
+                  "type": "object",
+                  "properties": {
+                    "escena": {
+                      "type": "integer"
+                    },
+                    "min": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "pinza_1": {
+                  "type": "object",
+                  "properties": {
+                    "escena": {
+                      "type": "integer"
+                    },
+                    "min": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "punto_medio": {
+                  "type": "object",
+                  "properties": {
+                    "escena": {
+                      "type": "integer"
+                    },
+                    "min": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "pinza_2": {
+                  "type": "object",
+                  "properties": {
+                    "escena": {
+                      "type": "integer"
+                    },
+                    "min": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "plot_point_2": {
+                  "type": "object",
+                  "properties": {
+                    "escena": {
+                      "type": "integer"
+                    },
+                    "min": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "crisis": {
+                  "type": "object",
+                  "properties": {
+                    "escena": {
+                      "type": "integer"
+                    },
+                    "min": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "climax": {
+                  "type": "object",
+                  "properties": {
+                    "escena": {
+                      "type": "integer"
+                    },
+                    "min": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "resolucion": {
+                  "type": "object",
+                  "properties": {
+                    "escena": {
+                      "type": "integer"
+                    },
+                    "min": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "imagen_cierre": {
+                  "type": "object",
+                  "properties": {
+                    "escena": {
+                      "type": "integer"
+                    },
+                    "min": {
+                      "type": "number"
+                    }
+                  }
+                }
+              }
+            },
+            "escalera_progresion": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "accion": {
+                    "type": "string"
+                  },
+                  "esperaba": {
+                    "type": "string"
+                  },
+                  "ocurre": {
+                    "type": "string"
+                  },
+                  "nivel": {
+                    "type": "string"
+                  },
+                  "descartado": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "escenas": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "encabezado": {
+                    "type": "string"
+                  },
+                  "gobierna_quiere": {
+                    "type": "string"
+                  },
+                  "se_opone_quiere": {
+                    "type": "string"
+                  },
+                  "valor": {
+                    "type": "string"
+                  },
+                  "carga_entrada": {
+                    "type": "string"
+                  },
+                  "carga_salida": {
+                    "type": "string"
+                  },
+                  "punto_inflexion": {
+                    "type": "string"
+                  },
+                  "tipo_inflexion": {
+                    "type": "string"
+                  },
+                  "vinculo": {
+                    "type": "string"
+                  },
+                  "funcion_estructural": {
+                    "type": "string"
+                  },
+                  "funcion_visual_sonora": {
+                    "type": "string"
+                  },
+                  "exposicion": {
+                    "type": "string"
+                  },
+                  "numero": {
+                    "type": "integer"
+                  },
+                  "min": {
+                    "type": "number"
+                  }
+                }
+              }
+            },
+            "setups_payoffs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "preparacion": {
+                    "type": "integer"
+                  },
+                  "pago": {
+                    "type": "integer"
+                  },
+                  "cambio": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "plan_exposicion": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "dato": {
+                    "type": "string"
+                  },
+                  "necesario_para": {
+                    "type": "string"
+                  },
+                  "escena": {
+                    "type": "string"
+                  },
+                  "como": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "duracion_estimada_min": {
+              "type": "number"
+            },
+            "locaciones": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
         }
       }
     },
