@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "titulo": "Caney",
+    "slug": "caney",
+    "creado": "2026-12-01",
+    "actualizado": "2026-12-01"
+  },
+  "ficha": {
+    "formato": "Cortometraje de ficción",
+    "duracion": "15–18 min",
+    "publico": "Adulto; evaluadores Ministerio de las Culturas (supuesto)",
+    "tono_objetivo": "Suspenso contenido, sin sobrenatural; ritmo lento; final sobrio",
+    "objetivo": "Reconocimiento como Proyecto Nacional, Ministerio de las Culturas (Ley 814 de 2003)",
+    "restricciones": [
+      "Los Santos, Santander: finca tabacalera, caney, vía al cañón",
+      "Presupuesto aprox. 55 millones COP",
+      "Sinopsis: una página a doble espacio"
+    ],
+    "no_negociables": [],
+    "supuestos": [
+      "Público y técnica asumidos",
+      "Formato de página: carta, TNR 12, doble espacio, márgenes 2,5 cm"
+    ],
+    "tecnica": "Live action (supuesto)"
+  },
+  "resumen_vivo": "",
+  "skills": {
+    "s01_sinopsis": {
+      "estado": "en_revision",
+      "version": "v1",
+      "archivo": "01_sinopsis/v1.md",
+      "puntuacion_gate": 4.3
+    },
+    "s02_personajes": {
+      "estado": "vacio",
+      "version": "v0"
+    },
+    "s03_historia": {
+      "estado": "vacio",
+      "version": "v0"
+    }
+  },
+  "continuidad": []
+}
