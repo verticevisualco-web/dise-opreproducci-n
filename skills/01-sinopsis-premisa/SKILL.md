@@ -80,7 +80,7 @@ Pasa la premisa elegida por la tabla de formato (`02_tono_y_formato.md §2`): ¿
 ### Paso 7 · Redacción de entregables
 Antes de redactar, arma la **cadena causal** de 5–9 puntos unidos por "pero / por lo tanto" (`05_redaccion_sinopsis.md §3`). Luego escribe, en este orden, según `plantillas/salida_sinopsis.md`:
 1. **Logline** (una oración, máx. dos; 25–45 palabras).
-2. **Sinopsis corta / gancho** (80–150 palabras, sin revelar el final; pieza de venta).
+2. **Sinopsis corta / gancho** (80–150 palabras, sin revelar el final; vende la experiencia).
 3. **Sinopsis larga / arco** — **máximo una página**: 400–550 palabras en largos/series, 200–400 en cortos, 80–150 en spots. Trama completa con final; no es escaleta ni tratamiento.
 4. **Declaración de tono** (registro, es/no es, comparables, imagen central, textura sonora).
 
