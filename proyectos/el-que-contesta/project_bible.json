@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "titulo": "El que contesta",
+    "slug": "el-que-contesta",
+    "creado": "2026-12-01",
+    "actualizado": "2026-12-01"
+  },
+  "ficha": {
+    "formato": "Cortometraje de ficción",
+    "duracion": "12–15 min",
+    "publico": "Adulto; evaluadores de convocatoria (supuesto)",
+    "tono_objetivo": "A proponer por S01",
+    "objetivo": "Convocatoria / fondo de producción",
+    "restricciones": [
+      "Máx. 3 sublocaciones en el Chicamocha (supuesto)",
+      "2 actores en cuadro + voces en off (supuesto)",
+      "Presupuesto bajo-medio, sin VFX pesados (supuesto)",
+      "Diálogo mínimo (supuesto)"
+    ],
+    "no_negociables": [
+      "Título: El que contesta",
+      "Guardabosques solitario en el Chicamocha",
+      "La llamada llega por radio desde el cañón",
+      "Voz del hermano desaparecido hace diez años"
+    ],
+    "supuestos": [
+      "Público y restricciones asumidos por el Orquestador; pendientes de confirmar"
+    ],
+    "tecnica": "Live action"
+  },
+  "resumen_vivo": "",
+  "skills": {
+    "s01_sinopsis": {
+      "estado": "en_revision",
+      "version": "v1",
+      "archivo": "01_sinopsis/v1.md",
+      "puntuacion_gate": 4.6
+    },
+    "s02_personajes": {
+      "estado": "vacio",
+      "version": "v0"
+    },
+    "s03_historia": {
+      "estado": "vacio",
+      "version": "v0"
+    }
+  },
+  "continuidad": []
+}
