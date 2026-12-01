@@ -22,6 +22,12 @@ Esta lista **crece con cada prueba real**: cuando una iteración revele un clich
 - Tema enunciado como palabra suelta: "trata sobre el amor y la pérdida".
 - Preguntas retóricas al lector en la sinopsis.
 - Final escondido en la sinopsis larga ("¿Lo conseguirá?"): la larga **siempre** revela el final.
+- Encadenar hechos con "y entonces…", "después…", "más tarde…" sin causa (rompe R8).
+- Presentar a secundarios con historia de fondo ("la camarera, que perdió a su madre…") cuando no mueven la trama.
+- Sinopsis larga escrita como pitch: eslóganes, "una historia que nadie olvidará", "¿hasta dónde llegarías…?".
+- Párrafos de diálogo transcrito; citas largas.
+- Apertura en calma con el mundo descrito antes de saber qué quiere el protagonista.
+- Medio resumido en una frase ("tras muchas dificultades…") y final desarrollado en detalle.
 
 ### En piezas de marca
 - El producto resuelve el conflicto emocional por arte de magia.

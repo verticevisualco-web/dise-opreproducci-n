@@ -72,7 +72,17 @@ tono:
 <80–150 palabras. No revela el final.>
 
 ## 7. Sinopsis larga (arco)
-<Extensión según formato. Incluye final y respuesta a la pregunta dramática.>
+**Cadena causal**
+1. 
+   PERO → 2. 
+   POR LO TANTO → 3. 
+   PERO → 4. 
+   ... → N. (final)
+
+**Sinopsis**
+<≤ 1 página (largo/serie 400–550 palabras · corto 200–400 · spot 80–150). Presente, 3.ª persona, en la voz de la obra. Primer párrafo = unidad activa. Personajes con rasgo + deseo + porqué. Ráfagas de diálogo opcionales. Medio ~50 %. Final contado.>
+
+`Extensión: ___ palabras · Personajes nombrados: ___`
 
 ## 8. Declaración de tono
 - **Registro:** <posición en los 5 ejes>
@@ -91,7 +101,7 @@ tono:
 ## 10. Informe Award-Ready Gate
 ```
 C1 _ · C2 _ · C3 _ · C4 _ · C5 _ · C6 _ · C7 _ · C8 _ · C9 _ · C10 _ [· C11 _] · Media _
-Checklist: _/10
+Checklist: _/16
 Lugares comunes: 
 Veredicto: 
 ```

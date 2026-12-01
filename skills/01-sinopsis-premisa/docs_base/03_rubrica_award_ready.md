@@ -32,7 +32,7 @@ Puntuar con honestidad: un 5 requiere poder citar la frase o imagen exacta que l
 
 Puntúa solo C1, C3, C4, C5 y C10 (1–5). Desempate: C4.
 
-## 4. Checklist obligatorio (10 checks)
+## 4. Checklist obligatorio (16 checks)
 
 - [ ] La logline tiene protagonista con rasgo, deseo concreto, oposición y apuesta.
 - [ ] El deseo es filmable (se puede ver si se consigue).
@@ -45,12 +45,20 @@ Puntúa solo C1, C3, C4, C5 y C10 (1–5). Desempate: C4.
 - [ ] La sinopsis contiene al menos dos imágenes concretas dibujables.
 - [ ] No hay lugares comunes de la lista roja sin justificación (doc 04).
 
+**Redacción de la sinopsis larga (doc 05):**
+- [ ] Extensión dentro del rango del formato y nunca más de una página (R1).
+- [ ] Presente, tercera persona, en el tono y la voz de la obra (R2–R3).
+- [ ] El primer párrafo establece qué quiere el protagonista y qué hace al respecto (R7).
+- [ ] Cada personaje nombrado tiene rasgo único + deseo + motivo; nº de nombres dentro del límite del formato (R4, P1).
+- [ ] La cadena causal no contiene eslabones "y entonces" (R8).
+- [ ] El medio ocupa ~50 % y el final supera en intensidad a la apertura; sin editorializar ni marketing (R9, P3–P5).
+
 ## 5. Informe de gate (formato)
 
 ```
 GATE S01 · vN
 C1 4 · C2 5 · C3 3 · ... · Media 4,2
-Checklist: 10/10
+Checklist: 16/16
 Lugares comunes detectados: ninguno | <lista + justificación>
 Veredicto: APROBABLE | ITERAR | ESCALAR AL HUMANO
 Notas accionables (si itera):

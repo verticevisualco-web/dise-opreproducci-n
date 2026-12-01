@@ -1,6 +1,6 @@
 ---
 name: sinopsis-premisa
-version: 0.1.0
+version: 0.2.0
 estado: especificada — pendiente de prueba con caso real
 description: Transforma una chispa, tema o brief en el núcleo dramático de un proyecto audiovisual (premisa, conflicto central, apuesta, ángulo original y tono) y entrega logline, sinopsis corta, sinopsis larga y declaración de tono con estándar de festival o producción comercial. Úsala cuando haya una idea inicial y una Ficha de Proyecto, antes de desarrollar personajes o estructura.
 depende_de: [ficha_proyecto]
@@ -10,6 +10,7 @@ docs_base:
   - docs_base/02_tono_y_formato.md
   - docs_base/03_rubrica_award_ready.md
   - docs_base/04_lugares_comunes.md
+  - docs_base/05_redaccion_sinopsis.md
 plantilla_salida: plantillas/salida_sinopsis.md
 ---
 
@@ -77,13 +78,20 @@ Puntúa las tres con la rúbrica rápida (`03_rubrica_award_ready.md §3`) y rec
 Pasa la premisa elegida por la tabla de formato (`02_tono_y_formato.md §2`): ¿cabe en la duración? ¿respeta las restricciones? ¿se puede contar en imágenes con la técnica elegida? Recorta o reescala antes de redactar.
 
 ### Paso 7 · Redacción de entregables
-Escribe, en este orden, según `plantillas/salida_sinopsis.md`:
-1. **Logline** (25–45 palabras, una oración).
-2. **Sinopsis corta / gancho** (80–150 palabras, sin revelar el final; vende la experiencia).
-3. **Sinopsis larga / arco** (350–700 palabras en largos/series; 200–400 en cortos; 80–150 en spots; incluye el final y cómo responde la pregunta dramática).
+Antes de redactar, arma la **cadena causal** de 5–9 puntos unidos por "pero / por lo tanto" (`05_redaccion_sinopsis.md §3`). Luego escribe, en este orden, según `plantillas/salida_sinopsis.md`:
+1. **Logline** (una oración, máx. dos; 25–45 palabras).
+2. **Sinopsis corta / gancho** (80–150 palabras, sin revelar el final; pieza de venta).
+3. **Sinopsis larga / arco** — **máximo una página**: 400–550 palabras en largos/series, 200–400 en cortos, 80–150 en spots. Trama completa con final; no es escaleta ni tratamiento.
 4. **Declaración de tono** (registro, es/no es, comparables, imagen central, textura sonora).
 
-Reglas de estilo: presente de indicativo, tercera persona, verbos de acción, imágenes concretas en vez de adjetivos de valoración ("conmovedor", "épico" están prohibidos), cero clichés de `04_lugares_comunes.md`.
+Reglas de redacción de la sinopsis larga (detalle en `05_redaccion_sinopsis.md`, R1–R9 y P1–P6):
+- Presente, tercera persona, **en el tono y la voz que tendrá la obra**.
+- Primer párrafo: protagonista con rasgo único, qué quiere y qué hace al respecto (unidad activa).
+- Cada personaje nombrado entra con rasgo único + qué quiere + por qué. Nombrar solo a quien mueve la trama.
+- Causalidad explícita entre puntos; nunca "y entonces".
+- Diálogo solo en ráfagas cortas (1–3 citas breves) para dar color.
+- Medio con carne (~50 % de la extensión); empieza grande, termina más grande; el final se cuenta y ata los cabos.
+- Sin editorializar, sin marketing, sin detalle literario, cero clichés de `04_lugares_comunes.md`.
 
 ### Paso 8 · Autoevaluación (Award-Ready Gate)
 Aplica la rúbrica completa y el checklist. Reporta puntuaciones honestas; si algo no pasa, itera tú mismo una vez antes de entregar e indica qué cambiaste.
@@ -96,7 +104,7 @@ Siempre la estructura de `plantillas/salida_sinopsis.md`: bloque YAML (para el B
 
 Aprobación recomendada si **todas** se cumplen:
 - Ningún criterio de la rúbrica < 3; media ≥ 4,0.
-- Los 10 checks obligatorios del checklist en ✅.
+- Los 16 checks obligatorios del checklist en ✅.
 - Cero lugares comunes de la lista roja sin justificación explícita.
 
 Detalle en `docs_base/03_rubrica_award_ready.md`.
