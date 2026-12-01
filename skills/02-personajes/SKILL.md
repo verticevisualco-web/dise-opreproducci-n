@@ -1,7 +1,7 @@
 ---
 name: diseno-personajes
-version: 0.1.0
-estado: especificada — pendiente de prueba con caso real
+version: 0.2.0
+estado: probada con caso real (Caney v1); pendiente de validar con el autor
 description: Construye el elenco de un proyecto audiovisual a partir del motor dramático aprobado en la Skill 01, sobre cinco pilares (tridimensionalidad, herida y mentira, deseo frente a necesidad, arco de transformación y red de relaciones y contraste), usando los arquetipos como punto de partida y no como resultado. Entrega una ficha maestra por personaje y la matriz de relaciones y fricción dramática. Úsala cuando la sinopsis esté aprobada y haya que definir quiénes son los personajes, qué quieren, qué necesitan y cómo se presionan entre sí.
 depende_de: [ficha_proyecto, s01_sinopsis]
 alimenta_a: [s03_historia]

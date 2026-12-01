@@ -32,9 +32,12 @@ Esta lista **crece con cada prueba real**. Cuando aparece un cliché nuevo, se a
 - El arco se resuelve por una revelación externa y no por una decisión del protagonista.
 - El antagonista "se arrepiente" al final sin escalones previos.
 - La necesidad se enuncia como lección moral ("aprender a confiar") sin una conducta visible que la contradiga al inicio.
+- **Personaje ausente o muerto que solo existe como motor de la culpa del protagonista.** Hay que darle un deseo propio y una contradicción, aunque solo aparezca en el pasado. (Hallado en *Caney*: Julián pasó de "el que quería vender" a "el que quería vender para darle estudio a su hija".)
+- **Dos secundarios que revelan la misma faceta del protagonista** sin que se note a primera vista. Comprobarlo en la matriz antes de redactar las fichas. (Hallado en *Caney*: Efraín y Julián revelaban los dos el orgullo de Ramiro.)
 
 ## Registro de nuevos hallazgos
 
 | Fecha | Proyecto | Cliché detectado | Alternativa adoptada |
 |---|---|---|---|
-| | | | |
+| 2026-12-01 | Caney | Ausente o muerto sin deseo propio (Julián) | Deseo propio: vender para pagar el estudio de Lucía; contradicción: quería vender lo que más disfrutaba |
+| 2026-12-01 | Caney | Dos secundarios con la misma faceta (Efraín y Julián: orgullo) | Efraín = terquedad y miedo al cambio (presente); Julián = rabia y amor no dicho (pasado) |
