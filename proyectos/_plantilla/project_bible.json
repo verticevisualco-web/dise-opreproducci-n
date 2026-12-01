@@ -1,0 +1,11 @@
+{
+  "meta": { "titulo": "", "slug": "", "creado": "", "actualizado": "" },
+  "ficha": { "formato": "", "duracion": "", "publico": "", "tono_objetivo": "", "objetivo": "", "restricciones": [], "no_negociables": [], "supuestos": [] },
+  "resumen_vivo": "",
+  "skills": {
+    "s01_sinopsis": { "estado": "vacio", "version": "v0" },
+    "s02_personajes": { "estado": "vacio", "version": "v0" },
+    "s03_historia": { "estado": "vacio", "version": "v0" }
+  },
+  "continuidad": []
+}

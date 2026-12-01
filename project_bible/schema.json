@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project Bible",
+  "description": "Fuente única de verdad del proyecto audiovisual. Solo contiene artefactos aprobados o marcados explícitamente con su estado.",
+  "type": "object",
+  "required": ["meta", "ficha", "resumen_vivo", "skills"],
+  "$defs": {
+    "estado": { "enum": ["vacio", "exploracion", "en_revision", "aprobado", "desactualizado"] },
+    "registro_skill": {
+      "type": "object",
+      "required": ["estado", "version"],
+      "properties": {
+        "estado": { "$ref": "#/$defs/estado" },
+        "version": { "type": "string", "pattern": "^v[0-9]+$" },
+        "fecha_aprobacion": { "type": "string", "format": "date" },
+        "aprobado_por": { "type": "string" },
+        "archivo": { "type": "string" },
+        "puntuacion_gate": { "type": "number" }
+      }
+    }
+  },
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["titulo", "slug"],
+      "properties": {
+        "titulo": { "type": "string" },
+        "slug": { "type": "string" },
+        "creado": { "type": "string", "format": "date" },
+        "actualizado": { "type": "string", "format": "date" }
+      }
+    },
+    "ficha": {
+      "type": "object",
+      "required": ["formato", "duracion", "publico", "tono_objetivo", "objetivo"],
+      "properties": {
+        "formato": { "type": "string" },
+        "duracion": { "type": "string" },
+        "publico": { "type": "string" },
+        "tono_objetivo": { "type": "string" },
+        "tecnica": { "type": "string" },
+        "objetivo": { "type": "string" },
+        "restricciones": { "type": "array", "items": { "type": "string" } },
+        "no_negociables": { "type": "array", "items": { "type": "string" } },
+        "marca": {
+          "type": "object",
+          "properties": {
+            "nombre": { "type": "string" },
+            "insight": { "type": "string" },
+            "mensaje_unico": { "type": "string" },
+            "cta": { "type": "string" }
+          }
+        },
+        "supuestos": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "resumen_vivo": { "type": "string", "maxLength": 1200 },
+    "skills": {
+      "type": "object",
+      "properties": {
+        "s01_sinopsis": {
+          "allOf": [{ "$ref": "#/$defs/registro_skill" }],
+          "properties": {
+            "logline": { "type": "string" },
+            "pregunta_dramatica": { "type": "string" },
+            "idea_controladora": { "type": "string" },
+            "motor_dramatico": {
+              "type": "object",
+              "properties": {
+                "protagonista_funcion": { "type": "string" },
+                "deseo_concreto": { "type": "string" },
+                "fuerza_oposicion": { "type": "string" },
+                "apuesta": { "type": "string" },
+                "reloj_o_presion": { "type": "string" },
+                "conflicto_niveles": {
+                  "type": "object",
+                  "properties": {
+                    "externo": { "type": "string" },
+                    "relacional": { "type": "string" },
+                    "interno": { "type": "string" }
+                  }
+                }
+              }
+            },
+            "gancho_ironia": { "type": "string" },
+            "angulo_original": { "type": "string" },
+            "sinopsis_corta": { "type": "string" },
+            "sinopsis_larga": { "type": "string" },
+            "tono": {
+              "type": "object",
+              "properties": {
+                "registro": { "type": "string" },
+                "es": { "type": "array", "items": { "type": "string" } },
+                "no_es": { "type": "array", "items": { "type": "string" } },
+                "comparables": { "type": "array", "items": { "type": "string" } },
+                "imagen_central": { "type": "string" }
+              }
+            }
+          }
+        },
+        "s02_personajes": { "$ref": "#/$defs/registro_skill" },
+        "s03_historia": { "$ref": "#/$defs/registro_skill" }
+      }
+    },
+    "continuidad": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["verificacion", "resultado"],
+        "properties": {
+          "verificacion": { "type": "string" },
+          "resultado": { "enum": ["OK", "TENSION", "CONTRADICCION"] },
+          "nota": { "type": "string" }
+        }
+      }
+    }
+  }
+}

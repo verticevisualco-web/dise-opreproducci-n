@@ -1,0 +1,58 @@
+# Documento Base 03 · Rúbrica y Award-Ready Gate
+
+Qué separa una idea **correcta** de una propuesta **memorable**.
+
+## 1. Rúbrica (1–5 por criterio)
+
+| # | Criterio | 1 — Débil | 3 — Correcto | 5 — Memorable |
+|---|---|---|---|---|
+| C1 | **Claridad del motor** | No se sabe qué quiere nadie | Deseo y obstáculo identificables | Deseo, oposición, apuesta y reloj se entienden en la logline |
+| C2 | **Especificidad** | Genérico, intercambiable | Algún detalle concreto | Personas, lugares y objetos que solo existen en esta historia |
+| C3 | **Gancho / ironía** | Situación sin tensión interna | Situación interesante | Contradicción que genera curiosidad inmediata |
+| C4 | **Originalidad del ángulo** | Ya visto sin variación | Variación reconocible | Cambia la experiencia frente a sus comparables |
+| C5 | **Apuesta** | Abstracta o inexistente | Clara pero moderada | Concreta, personal, irreversible; importa desde el inicio |
+| C6 | **Resonancia temática** | Sin tema o tema-sermón | Tema presente | Dilema con dos lados válidos que el final resuelve con costo |
+| C7 | **Final** | Ausente, azaroso o deus ex machina | Lógico | Sorprendente e inevitable; decisión del protagonista |
+| C8 | **Coherencia tonal** | Tono indefinido o contradictorio | Tono declarado | Tono preciso y sostenido, con es/no es nítido |
+| C9 | **Potencial visual** | Se cuenta solo con palabras | Algunas imágenes | Momentos clave pensados como imágenes memorables |
+| C10 | **Viabilidad de formato y producción** | No cabe en duración/recursos | Cabe con ajustes | Las restricciones son parte de la propuesta |
+
+Para piezas de marca, se añade:
+| C11 | **Verdad de marca** | Producto como héroe / mensaje dicho | Mensaje claro | Insight humano que la marca ilumina sin protagonizar |
+
+## 2. Umbral de aprobación
+
+- **Aprobable:** ningún criterio < 3 **y** media ≥ 4,0.
+- **Excelente (festival clase A / premio creativo):** media ≥ 4,5 y al menos C3, C4 y C7 en 5.
+- **Iterar:** cualquier criterio ≤ 2, o media < 4,0. Las notas de iteración deben señalar el criterio y proponer una intervención concreta.
+
+Puntuar con honestidad: un 5 requiere poder citar la frase o imagen exacta que lo justifica.
+
+## 3. Rúbrica rápida (para comparar las 3 premisas del Paso 5)
+
+Puntúa solo C1, C3, C4, C5 y C10 (1–5). Desempate: C4.
+
+## 4. Checklist obligatorio (10 checks)
+
+- [ ] La logline tiene protagonista con rasgo, deseo concreto, oposición y apuesta.
+- [ ] El deseo es filmable (se puede ver si se consigue).
+- [ ] La oposición puede ganar y tiene razones propias.
+- [ ] Hay una razón para que ocurra *ahora*.
+- [ ] La pregunta dramática se responde en el final de la sinopsis larga.
+- [ ] El final es una decisión del protagonista, con costo.
+- [ ] El ángulo se formula como "Es como X, pero Y" con diferencia sustancial.
+- [ ] La premisa cabe en la duración y respeta las restricciones de la Ficha.
+- [ ] La sinopsis contiene al menos dos imágenes concretas dibujables.
+- [ ] No hay lugares comunes de la lista roja sin justificación (doc 04).
+
+## 5. Informe de gate (formato)
+
+```
+GATE S01 · vN
+C1 4 · C2 5 · C3 3 · ... · Media 4,2
+Checklist: 10/10
+Lugares comunes detectados: ninguno | <lista + justificación>
+Veredicto: APROBABLE | ITERAR | ESCALAR AL HUMANO
+Notas accionables (si itera):
+ - C3: <diagnóstico> → <intervención propuesta>
+```

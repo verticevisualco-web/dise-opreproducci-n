@@ -1,0 +1,43 @@
+# Documento Base 04 · Lugares Comunes y Señales de Alerta
+
+Esta lista **crece con cada prueba real**: cuando una iteración revele un cliché nuevo, se añade aquí con su alternativa.
+
+## Lista roja (prohibidos salvo justificación explícita)
+
+### En la premisa
+| Lugar común | Por qué falla | Alternativa |
+|---|---|---|
+| "Debe aprender a..." / "descubrirá que..." | Describe el arco interno, no la acción | Nombra lo que hace y lo que le cuesta |
+| Protagonista "elegido/a" | Elimina la elección y el mérito | Que elija entrar al conflicto |
+| Todo era un sueño / una simulación | Anula las consecuencias | Que la revelación cambie el significado sin borrar lo vivido |
+| Muerte de un ser querido como único motor | Sobreusado, manipulador si no es específico | Hazlo específico: qué ritual, qué objeto, qué deuda pendiente |
+| Viaje de autodescubrimiento sin objetivo | Sin motor | Dale un destino concreto con plazo |
+| Trauma explicado por flashback de infancia | Explica en vez de dramatizar | Que el pasado se vea en conductas presentes |
+| El villano es malo porque sí | Oposición débil | Dale una razón que el público pueda entender |
+| El giro final es "estaba muerto" / "era la misma persona" | Agotado | Busca un giro que resignifique la relación, no la ontología |
+
+### En la redacción
+- Adjetivos de valoración: *conmovedor, épico, desgarrador, impactante, único, mágico, inolvidable*.
+- "Una historia sobre..." / "Un viaje..." / "Nada volverá a ser igual".
+- Tema enunciado como palabra suelta: "trata sobre el amor y la pérdida".
+- Preguntas retóricas al lector en la sinopsis.
+- Final escondido en la sinopsis larga ("¿Lo conseguirá?"): la larga **siempre** revela el final.
+
+### En piezas de marca
+- El producto resuelve el conflicto emocional por arte de magia.
+- "Conexión", "momentos", "lo que realmente importa" como insight.
+- Familia perfecta en cocina luminosa.
+- Montaje de diversidad sin historia.
+- Mensaje dicho en off al final que explica lo que ya se vio.
+
+## Señales de alerta (no prohibidas, pero exigen revisión)
+- Más de dos personajes con arco en un corto de < 10 min.
+- Mundo que necesita más de una frase de explicación en un formato breve.
+- Final abierto: válido solo si la pregunta dramática sí se responde y lo abierto es la temática.
+- Protagonista que es escritor/a, cineasta o artista en crisis creativa (autorreferencia).
+- Comparables que son todos del mismo año o del mismo autor.
+
+## Registro de nuevos hallazgos
+| Fecha | Proyecto | Cliché detectado | Alternativa adoptada |
+|---|---|---|---|
+| | | | |
