@@ -13,3 +13,6 @@
 | 2026-12-01 | S03 | v2 | Escaleta potenciada: recuerdo tras la 1.ª llamada, revelación de Efraín, confesión ampliada, tormenta que amaina, dos teléfonos en la lata | Gate 4,9 · aprobado en contenido por el autor | pendiente texto |
 | 2026-12-01 | S01 | v3 | Sinopsis alineada con S03 v2; una página verificada (334 palabras) | Gate 4,9 | pendiente texto |
 | 2026-12-01 | S02 | v2 | Efraín sabe que Julián no firmó; crisis ampliada; imagen final | — | pendiente texto |
+| 2026-12-02 | S03 | v3 | Integra el informe de script doctoring del autor: sin falso fantasma, Lucía sin trampa y con necesidad material, confesión podada (lógica corregida), cierre sin reconciliación | Gate 4,8 · 21/21 | pendiente |
+| 2026-12-02 | S01 | v4 | Sinopsis alineada con S03 v3; una página (329 palabras) | — | pendiente |
+| 2026-12-02 | S02 | v3 | Personajes alineados con el informe | — | pendiente |

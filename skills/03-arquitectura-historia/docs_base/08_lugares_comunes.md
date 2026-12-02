@@ -30,6 +30,19 @@ Esta lista **crece con cada prueba real**.
 | **Tensión plana** | Escalada continua sin alivio | Medir tensión y relajación | McKee, cap. 12 |
 | **Escenas de duración uniforme** | Todas las escenas duran lo mismo | Variar las duraciones | McKee, cap. 12 |
 
+## Hallados por script doctoring externo (Caney v2)
+
+| Fallo | Síntoma | Alternativa |
+|---|---|---|
+| **Los hilos del relojero** | Anclajes, rimas y tablas de pagos tan simétricos que el espectador siente el mecanismo antes que el silencio | Prueba del relojero (doc 07): dejar solo las rimas causales |
+| **Emboscada sin motivo propio** | Un personaje monta una situación (una llamada, una cita) solo para provocar al protagonista | Darle una razón propia e independiente para estar ahí; el encuentro como choque, no como trampa |
+| **Falso fantasma como suspenso** | Voces o frases del muerto en el presente; bordea otro género | Sonido real del lugar; la voz del ausente solo en el recuerdo |
+| **Confesión que psicoanaliza** | Un personaje parco nombra sus emociones ("por rabia, por orgullo") | El hecho desnudo y su costo; el silencio posterior hace el resto |
+| **Confesión con información imposible** | El personaje dice algo que no podía saber (lo que decía la llamada que no contestó) | Solo lo que vio, oyó o le dijeron antes |
+| **Antagonista sin necesidad material** | Quiere vender o irse solo por un motivo emocional | La tierra como sustento, carga o condena: predial, deuda, distancia |
+| **Reconciliación prematura** | El cierre resuelve con un gesto idílico tras una herida larga | Distancia física elocuente; una posibilidad abierta, no resuelta |
+| **Flashback que solo confirma** | El recuerdo repite lo que ya dijo una escena anterior | Que el recuerdo aporte una ambigüedad moral nueva |
+
 ## Señales de alerta
 
 - El incidente incitador cae después del 25 % sin una trama secundaria que sostenga el interés.
@@ -49,3 +62,4 @@ Esta lista **crece con cada prueba real**.
 | 2026-12-01 | Caney | Recuerdo cronológico antes del gancho (brief) | Recuerdo dramatizado tras la primera llamada sin respuesta |
 | 2026-12-01 | Caney | Pinza ubicada en el Acto I | Pinza 1 = recuerdo (Acto II-a); escena 3 = siembra |
 | 2026-12-01 | Caney | Incidente en dos tiempos (escenas 2 y 4) | Declarado y unido por una siembra (escena 3) |
+| 2026-12-02 | Caney (informe externo) | Mecanismo visible, emboscada, falso fantasma, confesión que psicoanaliza, antagonista sin necesidad material, reconciliación prematura, flashback que confirma | Ver tabla «Hallados por script doctoring externo»; escaleta v3 |

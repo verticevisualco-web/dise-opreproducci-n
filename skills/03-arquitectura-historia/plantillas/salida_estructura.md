@@ -115,8 +115,8 @@ locaciones: []
 
 ## 11. Informe Award-Ready Gate
 ```
-E1 _ · E2 _ · E3 _ · E4 _ · E5 _ · E6 _ · E7 _ · E8 _ · E9 _ · E10 _ · Media _
-Checklist: _/20
+R1 _ · R2 _ · R3 _ · R4 _ · R5 _ · R6 _ · R7 _ · R8 _ · R9 _ · R10 _ · Media _
+Checklist: _/21
 Continuidad:
 Lugares comunes:
 Autoiteración:

@@ -1,6 +1,6 @@
 ---
 name: arquitectura-historia
-version: 0.2.0
+version: 0.3.0
 estado: probada con caso real (Caney v1); pendiente de validar con el autor
 description: Convierte la sinopsis aprobada (S01) y el elenco aprobado (S02) en la arquitectura de la obra (forma, actos, puntos de giro, progresión, crisis, clímax y resolución) y la entrega como una escaleta escena por escena, con la función dramática y la función visual y sonora de cada bloque. Criterio construido sobre McKee (El guion) y Field (El manual del guionista). Úsala cuando haya premisa y personajes aprobados y haga falta decidir qué ocurre, en qué orden, con qué ritmo y por qué, antes del guion literario.
 depende_de: [ficha_proyecto, s01_sinopsis, s02_personajes]
@@ -133,7 +133,9 @@ Cruza la escaleta con la ficha:
 Si algo excede lo que permiten la Ficha o el presupuesto, reescala **antes** de entregar. Por ejemplo, se pueden fusionar escenas al estilo de las "escenas francesas": nueva escena por la entrada o salida de un personaje, sin cambiar de locación.
 
 ### Paso 10 · Autoevaluación (Award-Ready Gate)
-Aplica la rúbrica y el checklist del doc 07 y la lista roja del doc 08. Itera una vez antes de entregar y declara qué cambiaste.
+Aplica la rúbrica (R1–R10) y el checklist del doc 07, incluida la **prueba del relojero**, y la lista roja del doc 08. Itera una vez antes de entregar y declara qué cambiaste.
+
+**Lección de la prueba con *Caney*:** una escaleta puede puntuar alto en ingeniería (anclajes, pagos, rimas) y aun así sentirse fabricada. La organicidad se evalúa aparte y gana sobre la simetría.
 
 ## 4. Formato de salida
 
