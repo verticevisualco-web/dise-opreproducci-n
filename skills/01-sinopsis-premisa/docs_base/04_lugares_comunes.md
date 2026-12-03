@@ -41,6 +41,14 @@ Esta lista **crece con cada prueba real**: cuando una iteración revele un clich
 - Montaje de diversidad sin historia.
 - Mensaje dicho en off al final que explica lo que ya se vio.
 
+## Fallos de verosimilitud hallados en pruebas reales
+| Fallo | Caso | Alternativa |
+|---|---|---|
+| **Geografía o tiempos imposibles** | *El que contesta*: subir del fondo del cañón del Chicamocha con un herido a cuestas en una noche | Verificar distancias y tiempos con fuentes; reubicar la acción |
+| **Instituciones o alertas inexistentes** | *El que contesta*: "la base anuncia la creciente para el amanecer", sin sistemas de alerta temprana en la cuenca | Que el personaje lea la amenaza por sí mismo |
+| **Dispositivo parchado** | *Caney*: una línea prepago "recuperada" diez años después → parche 1: "la siguió pagando" → parche 2: dos líneas pagadas diez años. Lo detectó un informe externo. | **Si un dispositivo necesita dos parches, se reemplaza** por un objeto del mundo de los personajes (en *Caney*: el portón, las llaves, los papeles, la libreta) |
+| **Tecnología fría en un mundo táctil** | *Caney*: el teléfono frente al tabaco, el papel y la tierra | Preferir objetos de oficio, que además cargan memoria y exigen acción física |
+
 ## Señales de alerta (no prohibidas, pero exigen revisión)
 - Más de dos personajes con arco en un corto de < 10 min.
 - Mundo que necesita más de una frase de explicación en un formato breve.
@@ -51,4 +59,4 @@ Esta lista **crece con cada prueba real**: cuando una iteración revele un clich
 ## Registro de nuevos hallazgos
 | Fecha | Proyecto | Cliché detectado | Alternativa adoptada |
 |---|---|---|---|
-| | | | |
+| 2026-12-03 | Caney | Dispositivo telefónico parchado dos veces | Reemplazo por el portón, las llaves y los papeles |

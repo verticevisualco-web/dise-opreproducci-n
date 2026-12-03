@@ -5,12 +5,12 @@ subtitle: "Cortometraje de ficción · 15–18 min · Los Santos, Santander"
 
 # El centro del relato
 
-*Caney* es un drama de culpa y restitución tardía entre dos sobrevivientes de la misma herida. Ramiro guarda cargado el celular en el que dejó sonar la última llamada de su hermano, y paga cada mes esa línea. Lucía, la hija de ese hermano, nunca dejó de pagar la línea de su papá. Ninguno sabe del otro. La noche antes de que ella firme la venta, los dos llegan por primera vez a la cruz de la curva donde murió Julián.
+*Caney* es un drama de culpa y restitución tardía entre dos sobrevivientes de la misma herida. Hace diez años, Julián volvió de noche al portón de la finca a buscar unos papeles y a hablar con su hermano. Ramiro tenía las llaves en la mano y no abrió. Julián murió esa noche en la vía. Diez años después, la hija de Julián necesita esos mismos papeles para firmar la venta de su mitad, y golpea el mismo portón.
 
 Hay cuatro personajes con nombre. Cada uno ilumina una cara distinta de Ramiro:
 
-- **Lucía** saca su capacidad de decir la verdad.
-- **Julián**, en el pasado, muestra el amor y el resentimiento que nunca dijo.
+- **Lucía** saca su capacidad de decir la verdad y de soltar.
+- **Julián**, en el recuerdo, muestra el amor y el resentimiento que nunca dijo.
 - **Don Efraín** expone su terquedad y su miedo al cambio.
 
 # Ramiro — protagonista
@@ -21,29 +21,32 @@ Hay cuatro personajes con nombre. Cada uno ilumina una cara distinta de Ramiro:
 
 **Lo que no se ve.**
 
-- Cada cosecha deja un sobre para Lucía en la tienda, sin verla. Es poca plata: el tabaco ya no da.
-- Cada mes paga, sin decir nada, la recarga de una línea a la que nadie llama.
-- Para ir al pueblo da un rodeo por la trocha, porque desde hace diez años no pasa por la curva de la vía al cañón.
+- En una lata guarda las llaves del portón y una carpeta de hule con las escrituras, la sucesión y los recibos.
+- Cada tanto, en el corresponsal bancario de la tienda, paga la cuota vieja del Banco Agrario y el predial **a nombre de los dos hermanos**.
+- Cada cosecha deja un sobre para Lucía. Es poca plata: el tabaco ya no da.
+- Para ir al pueblo da un rodeo por la trocha, porque desde hace diez años no pasa por la curva donde murió Julián.
 
 **Lo que quiere.** Que la finca no se venda.
 
-**Lo que necesita.** Decir lo que calló y dejar de custodiar la tierra solo.
+**Lo que necesita.** Abrir lo que dejó cerrado: decir lo que calló y soltar la tierra que custodia solo.
 
-**La herida.** Hace diez años, cuando Julián quiso vender, Ramiro cargaba con la deuda del Banco Agrario y con el padre enfermo. Sintió que su hermano se iba y lo dejaba con todo. Julián le dijo «Yo no firmo sin hablar con usted», se fue en la moto y esa noche lo llamó. Ramiro vio el nombre en la pantalla y lo dejó sonar, por terquedad y también por resentimiento. Al amanecer, Julián estaba muerto. Nadie supo de la llamada.
+**La herida.** Hace diez años, cuando Julián quiso vender, Ramiro cargaba con la deuda del Banco Agrario y con el padre enfermo, y sintió que su hermano se iba y lo dejaba con todo. Julián le dijo «Yo no firmo sin hablar con usted» y se fue en la moto. Minutos después volvió a golpear el portón: «¡Ábrame, que soy yo! Se me quedaron los papeles… quiero hablar con usted.» Ramiro tenía las llaves en la mano. Apagó el candil y no abrió, por terquedad y también por resentimiento. Al amanecer le golpearon el portón para darle la noticia.
 
-**La creencia que le dejó.** *Lo que uno no dice, no se lo pueden quitar.* Por eso calla, trabaja solo y echa a todo el que habla de vender.
+**La creencia que le dejó.** *Lo que uno no abre, no se lo pueden quitar.* Por eso mantiene el portón con candado, los papeles en la lata y la boca cerrada.
 
-**Su contradicción.** Guarda todo (la tierra, el celular, el silencio) y con eso pierde lo que quiere guardar.
+**Su contradicción.** Guarda todo (la tierra, los papeles, el silencio) y con eso pierde lo que quiere guardar.
 
-**Su recorrido.** Empieza ensartando solo. Don Efraín le avisa que Lucía firma mañana y Ramiro lo echa. De noche, la lata vibra con el nombre de Julián: no contesta dos veces y contesta a la tercera. Nadie habla, pero él reconoce el sonido de la curva. Sale por la vía que lleva diez años esquivando, y una tractomula lo obliga a pegarse al talud. En la cruz encuentra a Lucía. Ante su pregunta empieza a mentir, se detiene y dice solo el hecho: «Vi el nombre en la pantalla. No contesté.» Después dice lo que sabía y que puede costarle la finca: que Julián no iba a firmar sin hablar con él y que la plata era para el estudio de ella. Al amanecer apaga su celular y lo deja junto al de Julián. No se convierte en otro hombre: dice dos frases y deja de cargar una batería.
+**Su poder.** Don Efraín se lo dice sin querer: para firmar, Lucía necesita el paz y salvo y la sucesión, y eso lo tiene él. Ramiro puede impedir la venta solo con no abrir.
+
+**Su recorrido.** Empieza ensartando solo, con el candado del portón cerrado. Esa noche golpean el portón y no sale, como hace diez años. Cuando vuelven los golpes, abre: encuentra una nota que le pide los papeles y ve una moto que baja hacia la curva. La sigue por la vía que lleva diez años esquivando, y un camión de carga lo obliga a pegarse al talud. En la cruz encuentra a Lucía. Cuando ella le pregunta si le abrió a su papá, empieza a mentir, se detiene y dice el hecho: «Lo oí golpear en el portón. Tenía la llave en la mano y no abrí.» Después dice lo que sabía: que Julián no iba a firmar sin hablar con él y que la plata era para el estudio de ella. Al amanecer deja sobre la mesa los papeles que ella necesita para firmar. No se convierte en otro hombre: abre un portón y suelta una carpeta.
 
 **Cómo se ve y se oye.**
 
 - Entra en escena por sus manos, ensartando, en la penumbra del caney.
-- Su gesto: pasa el pulgar por la pantalla apagada antes de guardar el celular.
+- Su gesto: pasa el pulgar por el candado antes de cerrarlo.
 - Su sonido: la aguja que atraviesa la hoja, seca y rítmica.
 - Habla poco, trata a todos de usted y usa frases cerradas como portones.
-- **Nunca dice el nombre de su hermano, ni siquiera en la confesión.**
+- Nunca dice el nombre de su hermano.
 
 > «Esa tierra no se vende. Ni entera ni a pedazos.»
 
@@ -55,9 +58,9 @@ Hay cuatro personajes con nombre. Cada uno ilumina una cara distinta de Ramiro:
 
 **Quién es.** Creció en Bucaramanga con su madre, que siempre le contó que su papá "se mató después de pelear con el tío". Estudia y trabaja. Lleva la chaqueta de su papá, una talla grande, y maneja moto como él.
 
-**Lo que necesita resolver.** La mitad de una finca que no siembra es un lastre: el predial, la distancia, un sobre que llega cada cosecha y no alcanza para nada. Don Efraín le ofrece una salida, y mañana firma.
+**Lo que necesita resolver.** La mitad de una finca que no siembra es un lastre: el predial, la distancia, un sobre que llega cada cosecha y no alcanza para nada. Don Efraín le ofrece una salida, y mañana firma. Pero para firmar necesita papeles que tiene su tío.
 
-**Lo que no se ve.** Con su primer sueldo empezó a pagar la línea de su papá y nunca dejó de hacerlo. Así conserva su voz en el buzón de mensajes. Tiene su teléfono viejo, y en el registro está la última llamada de esa noche: a Ramiro, sin respuesta.
+**Lo que no se ve.** Guardó diez años la llave vieja del portón que era de su papá. En el bolsillo de la chaqueta encontró la libreta de cuentas de Julián, manchada de barro. Por Efraín sabe una sola cosa de aquella noche: que su papá se devolvió a la finca por los papeles.
 
 **Lo que quiere.** Cerrar lo que su papá dejó abierto: vender, y no tener que volver.
 
@@ -65,17 +68,17 @@ Hay cuatro personajes con nombre. Cada uno ilumina una cara distinta de Ramiro:
 
 **La herida y la creencia que le dejó.** A los diez años esperó despierta a su papá, que no llegó. Desde entonces cree que *si nadie le dice la verdad, es porque nadie la tiene en cuenta.*
 
-**La noche antes de firmar.** Baja en la moto desde Bucaramanga y se detiene en la cruz de la curva, donde nunca había estado. Con el teléfono de su papá marca el último número del registro, solo para ver si todavía existe. No es una trampa: no espera que nadie conteste, y menos que alguien llegue.
+**La noche antes de firmar.** Baja en la moto desde Bucaramanga hasta el portón de la finca. La llave de su papá no gira en el candado oxidado. Golpea. Nadie abre. Deja una nota en la aldaba pidiendo los papeles para la notaría y baja a la cruz de la curva, donde nunca había estado. No espera que nadie la siga.
 
-**Su contradicción.** Quiere vender la tierra de su papá y no puede dejar de pagar la línea de su papá.
+**Su contradicción.** Quiere vender la tierra de su papá y guardó diez años la llave de un portón al que nunca volvió.
 
-**Su recorrido.** Pasa de cerrar sola a escuchar. Al amanecer deja el teléfono de su papá sobre la mesa del caney y se queda en el umbral, sin ensartar. Toca una hoja y se mira la goma en los dedos. No dice si firmará.
+**Su recorrido.** En la cruz le devuelve la llave a Ramiro: «No pienso volver.» Le pregunta, no le acusa: «Esa noche él volvió por los papeles. ¿Usted le abrió?» Escucha. Al amanecer pone la libreta de su papá junto a los papeles que Ramiro dejó en la mesa del caney y se queda en el umbral, sin ensartar. Toca una hoja y se mira la goma en los dedos. No dice si firmará.
 
 **Cómo se ve y se oye.**
 
-- Aparece sentada junto a la cruz, con la moto detenida y el teléfono en la mano.
+- Aparece como el haz de una moto en el portón y, después, sentada junto a la cruz con la libreta en la mano.
 - Su gesto: se sube el cierre de la chaqueta hasta el mentón.
-- Su sonido: el motor de la moto que se apaga.
+- Su sonido: la llave que no gira; el motor de la moto que se apaga.
 - Habla rápido y directo, como en Bucaramanga. Le dice «tío» y lo trata de usted.
 
 > «Lo del sobre no alcanza ni pa'l predial.»
@@ -86,13 +89,13 @@ Hay cuatro personajes con nombre. Cada uno ilumina una cara distinta de Ramiro:
 
 **Quién era.** El que más se reía en el caney y el que se quería ir. Sanguíneo, rápido y bromista: todo lo contrario de Ramiro.
 
-**Lo que quería.** Vender la finca para pagarle el estudio a Lucía, porque el tabaco ya no daba. Pero no a cualquier precio: no iba a firmar sin la palabra de su hermano.
+**Lo que quería.** Vender la finca para pagarle el estudio a Lucía, porque el tabaco ya no daba. Pero no a cualquier precio: no iba a firmar sin la palabra de su hermano. Esa noche volvió por los papeles y para hablar.
 
 **Su contradicción.** Quería vender lo que más disfrutaba.
 
-**Cómo se ve y se oye.** La moto. Le decía «mano» a su hermano. Cuando llegaba de noche gritaba desde el portón «¡Ábrame, que soy yo!». Es la única vez que se oye esa frase en la película, en el recuerdo. Su voz nunca se escucha en el presente.
+**Cómo se ve y se oye.** La moto. Le decía «mano» a su hermano. La libreta de cuentas siempre en el bolsillo de la chaqueta. Su voz nunca se escucha en el presente.
 
-> «Yo no firmo sin hablar con usted.»
+> «¡Ábrame, que soy yo! Se me quedaron los papeles… quiero hablar con usted.»
 
 # Don Efraín — secundario
 
@@ -102,7 +105,7 @@ Hay cuatro personajes con nombre. Cada uno ilumina una cara distinta de Ramiro:
 
 **Lo que quiere.** Cerrar el negocio: la finca entera o, al menos, la mitad de Lucía.
 
-**Lo que sabe.** Esa noche Julián no alcanzó a firmar. Efraín lo cuenta como un dato comercial, sin saber lo que le hace a Ramiro.
+**Lo que sabe.** Esa noche Julián no alcanzó a firmar: se devolvió a la finca por los papeles. Efraín lo cuenta como un dato comercial, sin saber lo que le hace a Ramiro. Y le recuerda, sin querer, su poder: los papeles los tiene él.
 
 **Su contradicción.** Compra tierra para que otros descansen en ella y él no ha vuelto a sembrar. Extraña la hoja.
 
@@ -113,15 +116,15 @@ Hay cuatro personajes con nombre. Cada uno ilumina una cara distinta de Ramiro:
 - Cuando cree que nadie lo ve, toma una hoja del caney y la huele.
 - Es cordial y paciente, y nunca levanta la voz.
 
-> «Eso ya estaba hablado con su hermano. La muchacha solo va a cerrar lo que él dejó abierto.»
+> «Pa' firmar piden el paz y salvo y la sucesión. Y eso lo tiene usted.»
 
 # Relaciones
 
 | | Qué despierta en Ramiro | Qué quiere de él | Qué quiere Ramiro | Choque |
 |---|---|---|---|---|
-| **Lucía** | Su capacidad de decir la verdad | Nada: no lo esperaba. Luego, la verdad | Que no venda | Vender o no vender; callar o decir |
-| **Julián** (recuerdo) | El amor y el resentimiento que nunca dijo | Su palabra para vender | Que no venda y que no se vaya | La pelea de la última noche |
-| **Don Efraín** | La terquedad y el miedo al cambio | La finca | Que se vaya | El campo frente al negocio de la tierra |
+| **Lucía** | Su capacidad de decir la verdad y de soltar | Los papeles; después, saber si le abrió a su papá | Que no venda | Retener o entregar; callar o decir |
+| **Julián** (recuerdo) | El amor y el resentimiento que nunca dijo | Que le abra y lo escuche | Que no venda y que no se vaya | El portón cerrado |
+| **Don Efraín** | La terquedad y el miedo al cambio | Los papeles y la finca | Que se vaya | El campo frente al negocio de la tierra |
 
 **Tres maneras de ver la tierra:**
 
@@ -129,4 +132,4 @@ Hay cuatro personajes con nombre. Cada uno ilumina una cara distinta de Ramiro:
 - **Lucía:** la tierra que no se siembra es una deuda.
 - **Don Efraín:** la venta es un trámite que quedó pendiente.
 
-**El espejo.** Ramiro paga y carga una línea; Lucía paga la otra. Los dos guardan viva la misma llamada, cada uno en un extremo, hasta la noche antes de la firma.
+**El espejo.** Ramiro guarda las llaves y los papeles; Lucía guarda la llave de su papá y su libreta. Los dos conservan lo que Julián dejó, cada uno a un lado del portón, hasta la noche antes de la firma.

@@ -1,6 +1,6 @@
 ---
 name: sinopsis-premisa
-version: 0.3.0
+version: 0.4.0
 estado: especificada — pendiente de prueba con caso real
 description: Transforma una chispa, tema o brief en el núcleo dramático de un proyecto audiovisual (premisa, conflicto central, apuesta, ángulo original y tono) y entrega logline, sinopsis corta, sinopsis larga y declaración de tono con estándar de festival o producción comercial. Úsala cuando haya una idea inicial y una Ficha de Proyecto, antes de desarrollar personajes o estructura.
 depende_de: [ficha_proyecto]
@@ -113,7 +113,7 @@ Siempre la estructura de `plantillas/salida_sinopsis.md`: bloque YAML (para el B
 
 Aprobación recomendada si **todas** se cumplen:
 - Ningún criterio de la rúbrica < 3; media ≥ 4,0.
-- Los 22 checks obligatorios del checklist en ✅.
+- Los 23 checks obligatorios del checklist en ✅, incluida la **verosimilitud del mundo y del dispositivo** (verificada con fuentes cuando la historia ocurre en un lugar real).
 - Cero lugares comunes de la lista roja sin justificación explícita.
 
 Detalle en `docs_base/03_rubrica_award_ready.md`.

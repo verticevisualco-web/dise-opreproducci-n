@@ -32,7 +32,7 @@ Puntuar con honestidad: un 5 requiere poder citar la frase o imagen exacta que l
 
 Puntúa solo C1, C3, C4, C5 y C10 (1–5). Desempate: C4.
 
-## 4. Checklist obligatorio (22 checks)
+## 4. Checklist obligatorio (23 checks)
 
 - [ ] La logline tiene protagonista con rasgo, deseo concreto, oposición y apuesta.
 - [ ] El deseo es filmable (se puede ver si se consigue).
@@ -44,6 +44,7 @@ Puntúa solo C1, C3, C4, C5 y C10 (1–5). Desempate: C4.
 - [ ] La premisa cabe en la duración y respeta las restricciones de la Ficha.
 - [ ] La sinopsis contiene al menos dos imágenes concretas dibujables.
 - [ ] No hay lugares comunes de la lista roja sin justificación (doc 04).
+- [ ] **Verosimilitud del mundo y del dispositivo:** si la historia ocurre en un lugar real, las distancias, los tiempos, las instituciones, la tecnología y la naturaleza coinciden con lo verificable (verificarlo con fuentes). Si el dispositivo central de la trama (un objeto, una llamada, una coincidencia) necesita más de un parche para ser creíble, se **reemplaza** por un objeto propio del mundo de los personajes.
 
 **Redacción de la sinopsis larga (doc 05):**
 - [ ] Extensión dentro del rango del formato y nunca más de una página (R1).
@@ -66,7 +67,7 @@ Puntúa solo C1, C3, C4, C5 y C10 (1–5). Desempate: C4.
 ```
 GATE S01 · vN
 C1 4 · C2 5 · C3 3 · ... · Media 4,2
-Checklist: 22/22
+Checklist: 23/23
 Lugares comunes detectados: ninguno | <lista + justificación>
 Veredicto: APROBABLE | ITERAR | ESCALAR AL HUMANO
 Notas accionables (si itera):

@@ -16,3 +16,6 @@
 | 2026-12-02 | S03 | v3 | Integra el informe de script doctoring del autor: sin falso fantasma, Lucía sin trampa y con necesidad material, confesión podada (lógica corregida), cierre sin reconciliación | Gate 4,8 · 21/21 | pendiente |
 | 2026-12-02 | S01 | v4 | Sinopsis alineada con S03 v3; una página (329 palabras) | — | pendiente |
 | 2026-12-02 | S02 | v3 | Personajes alineados con el informe | — | pendiente |
+| 2026-12-03 | S03 | v4 | Segundo informe: del teléfono al portón (golpes, llaves, papeles, libreta); camión veredal; Ramiro entrega los papeles; Lucía pregunta en vez de acusar | Gate 4,9 · 21/21 | pendiente |
+| 2026-12-03 | S01 | v5 | Nueva premisa del portón; logline, gancho y ángulo nuevos; una página (24 líneas) | Gate 4,9 | pendiente |
+| 2026-12-03 | S02 | v4 | Objetos y rituales sin teléfonos | — | pendiente |
