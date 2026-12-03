@@ -71,7 +71,7 @@
     },
     "s02_personajes": {
       "estado": "aprobado",
-      "version": "v6",
+      "version": "v7",
       "archivo": "02_personajes/final.md",
       "puntuacion_gate": 4.5,
       "fecha_aprobacion": "2026-12-03",
@@ -125,9 +125,9 @@
     },
     "s03_historia": {
       "estado": "aprobado",
-      "version": "v6",
+      "version": "v7",
       "archivo": "03_historia/final.md",
-      "puntuacion_gate": 4.9,
+      "puntuacion_gate": 4.7,
       "fecha_aprobacion": "2026-12-03",
       "aprobado_por": "autor",
       "forma": "minitrama",
@@ -137,19 +137,13 @@
       "columna_vertebral": "Que la finca no se venda (consciente) / decir por fin lo que se le quedó atravesado con su hermano (inconsciente).",
       "escena_obligatoria": "Ramiro frente a Lucía, en la cruz de la curva, la noche antes de la firma, obligado a contar qué pasó en el portón.",
       "duracion_estimada_min": 17.5,
-      "propuesta_en_revision": {
-        "version": "v7",
-        "archivo": "03_historia/v7.md",
-        "pedido": "Reajuste de tiempos (desenlace 33 %) y diseño de identificación del público",
-        "puntuacion_gate": 4.7,
-        "fecha": "2026-12-03",
-        "pendiente": [
-          "proporción 27/40/33",
-          "réplica de Julián en E5",
-          "línea de Lucía en E9",
-          "cierre sin texto"
-        ]
-      }
+      "duracion_estimada": "16:25 + créditos ≈ 17:25",
+      "proporciones": {
+        "planteamiento": "27 %",
+        "confrontacion": "40 %",
+        "desenlace": "33 %"
+      },
+      "cierre": "sin texto en pantalla"
     }
   },
   "continuidad": []

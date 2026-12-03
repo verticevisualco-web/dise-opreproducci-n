@@ -1,37 +1,82 @@
 ---
 skill: s03_historia
 proyecto: "caney"
-version: v6
+version: v7
 estado: aprobado
 modo: iteracion
-fuente_de_notas: "Informe de Revisión · Caney (Escaleta v5 → v6), diciembre 2026, aportado por el autor"
+fuente_de_notas: "Pedido del autor (2026-12-03): reajustar tiempos sin que el final ocupe casi la mitad, y lograr que el público se identifique y quiera sanar una pelea propia"
 forma: minitrama
 final_tipo: abierto
 actos: 3
 duracion_objetivo_min: "15–18"
-duracion_estimada_min: 17.5
+duracion_estimada_min: 17.4
 columna_vertebral: "Que la finca no se venda (consciente) / decir por fin lo que se le quedó atravesado con su hermano (inconsciente)."
 pregunta_dramatica: "¿Abrirá Ramiro, esta vez, lo que lleva diez años cerrado?"
 escena_obligatoria: "Ramiro frente a Lucía, en la cruz de la curva, la noche antes de la firma, obligado a contar qué pasó en el portón."
 prueba_de_unidad: "Debido a que Lucía necesita para mañana los papeles que Ramiro retuvo diez años para que la finca no se partiera, tiene que golpear el mismo portón que él no le abrió a su hermano; Ramiro sale a entregárselos para acabar, y termina contando lo que nunca dijo."
 anclajes:
   imagen_apertura: { escena: 1, min: 0.0 }
-  incidente_incitador: { escena: 2, min: 1.0 }
-  plot_point_1: { escena: 4, min: 3.0 }
-  pinza_1: { escena: 5, min: 4.5 }
-  punto_medio: { escena: 6, min: 6.0 }
-  pinza_2: { escena: 7, min: 7.25 }
-  plot_point_2: { escena: 8, min: 8.0 }
-  crisis: { escena: 9, min: 10.0 }
-  climax: { escena: 9, min: 11.75 }
-  resolucion: { escena: 10, min: 14.0 }
-  imagen_cierre: { escena: 10, min: 16.25 }
+  incidente_incitador: { escena: 2, min: 1.25 }
+  plot_point_1: { escena: 4, min: 3.75 }
+  pinza_1: { escena: 5, min: 5.25 }
+  punto_medio: { escena: 6, min: 7.0 }
+  pinza_2: { escena: 7, min: 8.15 }
+  plot_point_2: { escena: 8, min: 9.25 }
+  crisis: { escena: 9, min: 11.25 }
+  climax: { escena: 9, min: 12.5 }
+  resolucion: { escena: 10, min: 14.4 }
+  imagen_cierre: { escena: 10, min: 16.2 }
 locaciones: ["Finca: caney", "Finca: casa y portón con candado", "Tienda del pueblo (corresponsal bancario)", "Vía veredal que baja al cañón", "Curva de la vía veredal (con cruz)"]
 ---
 
-# Caney — Arquitectura de Historia · v6
+# Caney — Arquitectura de Historia · v7
 
-## 0. Integración del cuarto informe de script doctoring
+## 0. Ajuste de la v7: tiempos y diseño de la identificación
+
+**Pedido del autor.** El final debe tener peso narrativo sin ocupar casi la mitad del corto, y el público tiene que reconocerse: salir con ganas de llamar a esa persona con la que quedó una pelea pendiente.
+
+### 0.1 Redistribución de tiempos (relato ≈ 16:25 + créditos ≈ 17:25)
+
+| Bloque | Escenas | v6 | v7 | % v7 |
+|---|---|---|---|---|
+| Planteamiento | E1–E4 | 3:45 | 4:25 | 27 % |
+| Confrontación | E5–E8 | 5:45 | 6:30 | 40 % |
+| **Desenlace** | **E9–E10** | **7:00 (42 %)** | **5:30** | **33 %** |
+
+| Escena | v6 | v7 | Por qué |
+|---|---|---|---|
+| E1 | 0:45 | 1:00 | Tiempo para querer a Ramiro antes de saber su culpa; se siembra la aguja de Julián |
+| E2 | 1:30 | 1:45 | Efraín sin prisa; el dato de la bajada necesita aire para doler |
+| E3 | 0:45 | 0:50 | Igual función, sin apuro |
+| E4 | 0:45 | 0:50 | Un respiro más ante el portón: suspenso |
+| E5 | 1:45 | 2:00 | **La pelea tiene que ser reconocible** (ver 0.2): es la escena donde el público ve *su* pelea |
+| E6 | 1:15 | 1:15 | — |
+| E7 | 1:00 | 1:00 | — |
+| E8 | 1:45 | 2:15 | El reproche de Lucía necesita espacio; prepara la confesión |
+| **E9** | **4:30** | **3:30** | Menos tiempo y más concentrado: excusa (0:40) → «subió a avisarle» (0:20) → la memoria (1:30) → el silencio y el «mañana» de Lucía (0:40) → regreso (0:20) |
+| **E10** | **2:30** | **2:00** | Lo justo para el nombre, la aguja y el tinto; sin estirar |
+
+**El final pesa por cuatro cosas, no por los minutos:**
+1. lo que se siembra antes;
+2. la frase que todos hemos pensado;
+3. que Lucía también tenga su "mañana";
+4. un gesto de reparación pequeño y posible.
+
+### 0.2 Diseño de la identificación (para que el público quiera llamar a alguien)
+
+| Recurso | Dónde | Cómo funciona en el espectador |
+|---|---|---|
+| **Una pelea banal y mutua** | E5 | La pelea no es por un crimen. Es por plata, por el papá enfermo y por "el que se fue y el que se quedó", la pelea de casi todas las familias. **Los dos hieren:** Ramiro le echa en cara el crédito y al papá; Julián le devuelve «Usted se quedó porque no fue capaz de irse». Nadie es el villano, y el público reconoce lo que dijo y lo que le dijeron. |
+| **La desproporción** | E5 → E9 | Un motivo pequeño (orgullo, una deuda de abonos) y una consecuencia irreversible. La identificación nace de pensar "yo también he dejado de contestar por menos". |
+| **«Yo pensé: mañana bajo y hablamos»** | E9 | Es el centro emocional del corto: lo que todo el mundo ha pensado alguna vez. Se dice una sola vez, sin subrayar, y después viene un silencio largo. No es una moraleja: es un hecho de esa noche. |
+| **Lucía también tuvo su "mañana"** | E9 | Tras el silencio, ella: «Yo tampoco lo llamé a usted. Diez años.» La culpa deja de ser solo de Ramiro. **La pelea pendiente entre los vivos todavía se puede arreglar**, y esa es la puerta que el espectador se lleva puesta. |
+| **La reparación es pequeña y posible** | E10 | No hay abrazo, perdón explícito ni milagro: un tinto, el portón abierto y un nombre dicho con cariño. Es lo que cualquier espectador podría hacer hoy: llamar, sentarse, nombrar. |
+| **El muerto con alegría, no solo con culpa** | E1 → E10 | La aguja de Julián se siembra en E1 (Ramiro la mira de reojo y no la toca) y se paga en E10: «Julián ensartaba torcido. Y silbando». El público recuerda a sus vivos por lo cotidiano, no por la pelea. |
+| **Sin texto final** | Cierre | Ni dedicatoria ni frase en pantalla. La invitación a llamar a alguien funciona mejor si no se dice. *(Si el autor quiere una dedicatoria, que sea un nombre y no una frase.)* |
+
+---
+
+## 0-bis. (Histórico) Integración del cuarto informe de script doctoring
 
 **Norte del informe, adoptado.** *Mantener la sobriedad del cine rural sin caer en el hermetismo frío: la contención funciona cuando acumula presión para que, en el clímax, la verdad salga con el peso nostálgico de lo que nunca se dijo a tiempo.*
 
@@ -74,19 +119,20 @@ locaciones: ["Finca: caney", "Finca: casa y portón con candado", "Tienda del pu
 ## 3. Anclajes
 | Anclaje | Escena | Min | % | Qué ocurre | Cambio de valor |
 |---|---|---|---|---|---|
-| Imagen de apertura | E1 | 0:00 | 0 % | El ensarte; el candado cerrado | Rutina + |
-| Incidente incitador | E2 | 1:00 | 6 % | Efraín: Lucía firma mañana; Julián «subió a hablar con usted antes de firmar»; los papeles los tiene Ramiro | La finca entera + → − |
-| Plot point 1 | E4 | 3:00 | 18 % | Golpes en el portón; una llave que no gira. No sale. | El encierro, roto desde fuera |
-| Pinza 1 | E5 | 4:30 | 27 % | Recuerdo: el crédito, el padre, «No firmo sin hablar con usted»; «¡Ábrame…!»; las llaves en la mano | Hermandad + → muerte − − |
-| Punto medio | E6 | 6:00 | 36 % | Abre el portón; la nota; sale con la carpeta | Cerrar → abrir |
-| Pinza 2 | E7 | 7:15 | 44 % | La luz y el rugido de un camión invisible lo pegan al talud | Evadir → arriesgar el cuerpo |
-| Plot point 2 (negativo) | E8 | 8:00 | 48 % | La llave devuelta; la carpeta rechazada; los comprobantes de los giros | Cerrar rápido → imposible − − |
-| Crisis | E9 | 10:00 | 61 % | Excusas; «Subió a avisarle que vendía» | Momento estático |
-| Clímax (positivo) | E9 | 11:45 | 71 % | Ramiro cuenta la última conversación y el portón | Verdad − → + |
-| Regreso | E9 | 13:15 | 80 % | Lucía lo lleva de vuelta en la moto, en silencio | El silencio cambia de temperatura |
-| Resolución / cierre | E10 | 14:00–16:30 | 85–100 % | Papeles sin condiciones; «Julián ensartaba torcido»; el tinto con el portón abierto | Una compañía sin promesa |
+| Imagen de apertura | E1 | 0:00 | 0 % | El ensarte; la aguja de Julián en un clavo; el candado cerrado | Rutina + |
+| Incidente incitador | E2 | 1:15 | 8 % | Efraín: Lucía firma mañana; Julián «subió a hablar con usted antes de firmar»; los papeles los tiene Ramiro | La finca entera + → − |
+| Plot point 1 | E4 | 3:45 | 23 % | Golpes en el portón; una llave que no gira. No sale. | El encierro, roto desde fuera |
+| Pinza 1 | E5 | 5:15 | 32 % | Recuerdo: la pelea mutua; «No firmo sin hablar con usted»; «¡Ábrame…!»; las llaves en la mano | Hermandad + → muerte − − |
+| Punto medio | E6 | 7:00 | 43 % | Abre el portón; la nota; sale con la carpeta | Cerrar → abrir |
+| Pinza 2 | E7 | 8:10 | 50 % | La luz y el rugido de un camión invisible lo pegan al talud | Evadir → arriesgar el cuerpo |
+| Plot point 2 (negativo) | E8 | 9:15 | 56 % | La llave devuelta; la carpeta rechazada; los comprobantes de los giros | Cerrar rápido → imposible − − |
+| Crisis | E9 | 11:15 | 68 % | Excusas; «Subió a avisarle que vendía» | Momento estático |
+| Clímax (positivo) | E9 | 12:30 | 76 % | La memoria: la pelea, las llaves apretadas, «Yo pensé: mañana bajo y hablamos» | Verdad − → + |
+| El "mañana" de Lucía | E9 | 13:15 | 81 % | «Yo tampoco lo llamé a usted. Diez años.» | La culpa, compartida |
+| Regreso | E9 | 13:55 | 85 % | Lucía lo lleva de vuelta en la moto | El silencio cambia de temperatura |
+| Resolución / cierre | E10 | 14:25–16:25 | 88–100 % | Papeles sin condiciones; «Julián ensartaba torcido»; el tinto con el portón abierto | Una compañía posible |
 
-*Proporciones deliberadamente asimétricas: el desenlace (E9–E10, 7:00) ocupa el 42 % del relato, según el informe.*
+*Planteamiento 27 % · confrontación 40 % · desenlace 33 %.*
 
 ## 4. Escalera de progresión
 | # | Acción de Ramiro | Esperaba | Ocurre (el abismo) | Nivel | Queda descartado | Magnitud |
@@ -107,18 +153,18 @@ locaciones: ["Finca: caney", "Finca: casa y portón con candado", "Tienda del pu
 ## 5. Escaleta
 | # | Encabezado | Min | Gobierna → quiere | Se opone → quiere | Valor: entrada → salida | Punto de inflexión (A/R) | Vínculo | Función estructural | Función visual y sonora | Exposición que transporta |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | INT. CANEY / EXT. PORTÓN – AMANECER | 0:45 | Ramiro → que el día sea igual | El mundo → entrar | Rutina + → amenaza − | A: un motor en el camino | — | Imagen de apertura | La aguja, la goma en los dedos; el candado cerrado | El oficio y el encierro |
-| 2 | EXT. PATIO DE LA FINCA – DÍA | 1:30 | Don Efraín → cerrar el negocio | Ramiro → que se vaya sin hablar | La finca entera + → partida − | **R:** «La muchacha firma mañana. Su hermano estuvo en mi casa con el negocio hablado, pero a última hora dijo que tenía que subir primero a la finca a hablar con usted antes de firmar. Y en esa bajada se mató en la curva. Pa' firmar piden levantar la hipoteca y la sucesión. Y eso lo tiene usted.» Ramiro lo echa. | PERO | Incidente incitador | Manos limpias frente a manos teñidas; Efraín huele una hoja | Solo lo que Efraín puede saber; la firma mañana; los papeles retenidos |
-| 3 | EXT. BIFURCACIÓN / INT. TIENDA (corresponsal bancario) – DÍA | 0:45 | Ramiro → cumplir su ritual sin palabras | La tendera → conversar | El pasado bajo control + → − | **R:** «La muchacha de Julián bajó al pueblo.» | POR LO TANTO | Siembra | Toma la trocha; paga el **predial anual de toda la finca** y hace un **giro a nombre de Lucía** a Bucaramanga; guarda los comprobantes | Que sostiene la finca entera y le gira plata a Lucía sin llamarla |
-| 4 | INT. CASA / EXT. PORTÓN – NOCHE | 0:45 | Quien llega → entrar | Ramiro → que se vaya | El encierro → roto desde fuera | **A:** tormenta, apagón, una moto, la cadena, una llave vieja que no gira, golpes. La mano en la lata que se detiene. No sale. | PERO | Plot point 1 | El haz en el portón; la cadena | Alguien tiene una llave vieja |
-| 5 | RECUERDO – PORTÓN / CASA – NOCHE (diez años antes) | 1:45 | Julián → la bendición de su hermano para vender | Ramiro → que no se venda y que no se vaya | Hermandad + → muerte − − | **A:** Julián llega de donde Efraín. Pelea: el estudio de la niña. Ramiro: «¿Y el crédito de los abonos? ¿Y lo de mi apá? ¿Quién paga eso desde Bucaramanga?» La tos del padre. Julián: «Yo no firmo sin hablar con usted.» Se va en la moto, furioso. Minutos después, golpes: «¡Ábrame, que soy yo! Se me quedaron los papeles… quiero hablar con usted.» Ramiro detrás de la puerta, con las llaves apretadas en la mano. Apaga el candil. No abre. La moto baja. Al amanecer, golpes: la noticia. | (Bisagra: los golpes, presente / pasado) | Pinza 1 · recuerdo dramatizado | La frase en el portón; las llaves apretadas; el candil; la moto que baja | La deuda concreta, el padre enfermo, la bendición, el portón, la muerte. *Ironía dramática:* el público sabe que Julián volvía para hablar. |
+| 1 | INT. CANEY / EXT. PORTÓN – AMANECER | 1:00 | Ramiro → que el día sea igual | El mundo → entrar | Rutina + → amenaza − | A: un motor en el camino | — | Imagen de apertura | La aguja, la goma en los dedos; **en un clavo, una aguja vieja de mango tallado que Ramiro mira de reojo y no toca**; el candado cerrado | El oficio, el encierro y una ausencia (sin explicarla) |
+| 2 | EXT. PATIO DE LA FINCA – DÍA | 1:45 | Don Efraín → cerrar el negocio | Ramiro → que se vaya sin hablar | La finca entera + → partida − | **R:** «La muchacha firma mañana. Su hermano estuvo en mi casa con el negocio hablado, pero a última hora dijo que tenía que subir primero a la finca a hablar con usted antes de firmar. Y en esa bajada se mató en la curva. Pa' firmar piden levantar la hipoteca y la sucesión. Y eso lo tiene usted.» Ramiro lo echa. | PERO | Incidente incitador | Manos limpias frente a manos teñidas; Efraín huele una hoja | Solo lo que Efraín puede saber; la firma mañana; los papeles retenidos |
+| 3 | EXT. BIFURCACIÓN / INT. TIENDA (corresponsal bancario) – DÍA | 0:50 | Ramiro → cumplir su ritual sin palabras | La tendera → conversar | El pasado bajo control + → − | **R:** «La muchacha de Julián bajó al pueblo.» | POR LO TANTO | Siembra | Toma la trocha; paga el **predial anual de toda la finca** y hace un **giro a nombre de Lucía** a Bucaramanga; guarda los comprobantes | Que sostiene la finca entera y le gira plata a Lucía sin llamarla |
+| 4 | INT. CASA / EXT. PORTÓN – NOCHE | 0:50 | Quien llega → entrar | Ramiro → que se vaya | El encierro → roto desde fuera | **A:** tormenta, apagón, una moto, la cadena, una llave vieja que no gira, golpes. La mano en la lata que se detiene. No sale. | PERO | Plot point 1 | El haz en el portón; la cadena | Alguien tiene una llave vieja |
+| 5 | RECUERDO – PORTÓN / CASA – NOCHE (diez años antes) | 2:00 | Julián → la bendición de su hermano para vender | Ramiro → que no se venda y que no se vaya | Hermandad + → muerte − − | **A:** Julián llega de donde Efraín. Pelea: el estudio de la niña. Ramiro: «¿Y el crédito de los abonos? ¿Y lo de mi apá? ¿Quién paga eso desde Bucaramanga?» Julián, herido, devuelve el golpe: «Usted se quedó porque no fue capaz de irse.» Silencio. La tos del padre. Ya en la puerta, Julián baja la voz: «Yo no firmo sin hablar con usted.» Se va en la moto. **La pelea es mutua y banal: la de cualquier familia.** Minutos después, golpes: «¡Ábrame, que soy yo! Se me quedaron los papeles… quiero hablar con usted.» Ramiro detrás de la puerta, con las llaves apretadas en la mano. Apaga el candil. No abre. La moto baja. Al amanecer, golpes: la noticia. | (Bisagra: los golpes, presente / pasado) | Pinza 1 · recuerdo dramatizado | La frase en el portón; las llaves apretadas; el candil; la moto que baja | La deuda concreta, el padre enfermo, la bendición, el portón, la muerte. *Ironía dramática:* el público sabe que Julián volvía para hablar. |
 | 6 | EXT. PORTÓN – NOCHE | 1:15 | Quien golpea → que le abran | Ramiro → no abrir | Cerrar → abrir | **A:** vuelven los golpes. Saca las llaves de la lata y **abre**. No hay nadie. La nota: «traiga el levantamiento de la hipoteca y la sucesión». Saca la carpeta de hule, la mete bajo la ruana y sale. A lo lejos, la luz roja de una moto. | POR LO TANTO | Punto medio | El candado que cede; la carpeta bajo la ruana | Es Lucía; necesita los papeles |
 | 7 | EXT. VÍA VEREDAL – NOCHE | 1:00 | Ramiro → alcanzarla | La vía → no dejarlo pasar | Evadir → arriesgar el cuerpo | **A:** un camión que no vemos (diésel, freno de aire, luces altas) lo pega al talud; la carpeta contra el pecho. Sigue. | POR LO TANTO | Pinza 2 | Fuera de campo total | El peligro de esa vía |
-| 8 | EXT. CURVA, JUNTO A LA CRUZ – NOCHE | 1:45 | Ramiro → entregar la carpeta y acabar | Lucía → no recibirle nada | Cerrar rápido → imposible − − | **R/A:** Lucía, con su chaqueta, saca del morral la caja de lata pequeña de su papá: la libreta, la cédula, la llave. No lo esperaba. Le devuelve la llave: «No pienso volver.» Ramiro le tiende la carpeta. «¿Diez años y ahora me los trae de afán?» Le pone en la mano los comprobantes de los giros: «Usted mandaba esa plata como quien paga una multa para no tener que verme la cara.» Y la necesidad: «Yo necesito esa plata ahora, no un giro cada mes.» | PERO | Plot point 2 (negativo) | La cruz; la caja de lata; los comprobantes mojados; llovizna | El reproche de la distancia; los papeles retenidos; la necesidad de Lucía |
-| 9 | EXT. CURVA – NOCHE (continúa; Lucía apaga la moto) | 4:30 | Lucía → saber qué pasó esa noche | Ramiro → no contarlo | Verdad − → +; el silencio cambia de temperatura | **(1) Crisis:** «Esa noche él subió a hablar con usted. ¿Usted le abrió?» Silencio. Excusas: «Estaba lloviendo duro… su abuelo estaba mal…» **(2)** Lucía, dura: «Subió a avisarle que vendía. Ya lo había decidido.» Tiempo muerto. **(3) Clímax, la memoria:** Ramiro cuenta, a pedazos: que él le echó en cara el crédito de los abonos y al papá enfermo; que su hermano le dijo que no firmaba sin su bendición; que se fue bravo; que volvió bajo el aguacero a golpear «pa' que habláramos». «Yo estaba detrás de la puerta. Con las llaves así, apretadas. Esperando que rogara un poquito más.» Pausa. «Yo pensé: mañana bajo y hablamos.» Silencio largo. Ramiro llora en silencio, sin taparse. Lucía lo escucha por primera vez sin rencor. No toma la carpeta. Al rato: «Súbase.» Lo lleva de vuelta en la moto por la misma vía, hasta el portón. | POR LO TANTO | Crisis + clímax + regreso | La moto apagada; la llovizna que cesa; Ramiro de pie junto a la cruz; después, los dos en la moto bajando la vía en la madrugada | La última conversación, contada por quien la calló; sin adjetivos de emoción; "mañana" como hecho, no como moraleja |
-| 10 | INT. CANEY / PATIO – AMANECER (día de la firma) | 2:30 | Ramiro → soltar sin pedir nada | La decisión de Lucía → no prometer | Retener → entregar; soledad → compañía | **A:** sobre la mesa, la carpeta lista para firmar hoy si ella quiere, sin condiciones. Lucía entra y mira el caney donde trabajó su papá. En un clavo, una aguja vieja de mango tallado. Ramiro: «Julián ensartaba torcido. Y silbando.» Es la primera vez que dice el nombre. Lucía casi sonríe. Guarda la carpeta en el morral sin prometer nada. Ramiro pone dos pocillos de tinto. Se sientan frente al patio, con el portón abierto. No sabemos si firmará. | POR LO TANTO | Resolución e imagen de cierre | La aguja de Julián; el vapor del tinto; dos personas frente al portón abierto; amanecer seco | Un detalle cotidiano de Julián: el duelo compartido |
+| 8 | EXT. CURVA, JUNTO A LA CRUZ – NOCHE | 2:15 | Ramiro → entregar la carpeta y acabar | Lucía → no recibirle nada | Cerrar rápido → imposible − − | **R/A:** Lucía, con su chaqueta, saca del morral la caja de lata pequeña de su papá: la libreta, la cédula, la llave. No lo esperaba. Le devuelve la llave: «No pienso volver.» Ramiro le tiende la carpeta. «¿Diez años y ahora me los trae de afán?» Le pone en la mano los comprobantes de los giros: «Usted mandaba esa plata como quien paga una multa para no tener que verme la cara.» Y la necesidad: «Yo necesito esa plata ahora, no un giro cada mes.» | PERO | Plot point 2 (negativo) | La cruz; la caja de lata; los comprobantes mojados; llovizna | El reproche de la distancia; los papeles retenidos; la necesidad de Lucía |
+| 9 | EXT. CURVA – NOCHE (continúa; Lucía apaga la moto) | 3:30 | Lucía → saber qué pasó esa noche | Ramiro → no contarlo | Verdad − → +; el silencio cambia de temperatura | **(1) Crisis:** «Esa noche él subió a hablar con usted. ¿Usted le abrió?» Silencio. Excusas: «Estaba lloviendo duro… su abuelo estaba mal…» **(2)** Lucía, dura: «Subió a avisarle que vendía. Ya lo había decidido.» Tiempo muerto. **(3) Clímax, la memoria:** Ramiro cuenta, a pedazos: que él le echó en cara el crédito de los abonos y al papá enfermo; que su hermano le dijo que no firmaba sin su bendición; que se fue bravo; que volvió bajo el aguacero a golpear «pa' que habláramos». «Yo estaba detrás de la puerta. Con las llaves así, apretadas. Esperando que rogara un poquito más.» Pausa. **«Yo pensé: mañana bajo y hablamos.»** Silencio largo. Ramiro llora sin taparse. Lucía lo escucha por primera vez sin rencor. Después, casi para ella: **«Yo tampoco lo llamé a usted. Diez años.»** No toma la carpeta. Al rato: «Súbase.» Lo lleva de vuelta en la moto por la misma vía, hasta el portón. | POR LO TANTO | Crisis + clímax + regreso | La moto apagada; la llovizna que cesa; Ramiro de pie junto a la cruz; después, los dos en la moto bajando la vía en la madrugada | La última conversación, contada por quien la calló; sin adjetivos de emoción; "mañana" como hecho, no como moraleja |
+| 10 | INT. CANEY / PATIO – AMANECER (día de la firma) | 2:00 | Ramiro → soltar sin pedir nada | La decisión de Lucía → no prometer | Retener → entregar; soledad → compañía | **A:** sobre la mesa, la carpeta lista para firmar hoy si ella quiere, sin condiciones. Lucía entra y mira el caney donde trabajó su papá. Ramiro descuelga del clavo la aguja vieja de mango tallado, la que no tocó en E1. «Julián ensartaba torcido. Y silbando.» Es la primera vez que dice el nombre. Lucía casi sonríe. Guarda la carpeta en el morral sin prometer nada. Ramiro pone dos pocillos de tinto. Se sientan frente al patio, con el portón abierto. No sabemos si firmará. | POR LO TANTO | Resolución e imagen de cierre | La aguja de Julián; el vapor del tinto; dos personas frente al portón abierto; amanecer seco | Un detalle cotidiano de Julián: el duelo compartido |
 
-`Duración total estimada: 16:30 + créditos ≈ 17:30 · Escenas: 10 · Locaciones: 5 sets en 4 lugares · Noche: 6 · Lluvia: 4–7 tormenta, 8–9 llovizna (cesa en 9) · Sin teléfonos · Sin vehículos pesados en cuadro`
+`Duración total estimada: 16:25 + créditos ≈ 17:25 · Planteamiento 27 % · Confrontación 40 % · Desenlace 33 % · Escenas: 10 · Locaciones: 5 sets en 4 lugares · Noche: 6 · Lluvia: 4–7 tormenta, 8–9 llovizna (cesa en 9) · Sin teléfonos · Sin vehículos pesados en cuadro`
 
 ## 6. Curva de valores
 ```
@@ -152,6 +198,8 @@ locaciones: ["Finca: caney", "Finca: casa y portón con candado", "Tienda del pu
 | La moto de Julián que baja (E5) | La moto de Lucía que sube con Ramiro por la misma vía (E9) | La vía que se llevó a uno devuelve al otro |
 | La llave que no gira (E4) / la caja de Bucaramanga (E8) | Por qué Julián tuvo que golpear | Lógica del pasado |
 | Ramiro nunca dice el nombre (E1–E9) | «Julián ensartaba torcido» (E10) | El nombre llega con el cariño |
+| La aguja vieja que Ramiro no toca (E1) | La descuelga y la nombra (E10) | El muerto vuelve por lo cotidiano, no por la culpa |
+| «Usted se quedó porque no fue capaz de irse» (E5) | «Yo tampoco lo llamé a usted» (E9) | Las heridas de la pelea son de todos: la reparación, también |
 | El candado cerrado (E1) | El tinto con el portón abierto (E10) | El encierro, abierto |
 
 ## 9. Plan de exposición
@@ -181,28 +229,31 @@ locaciones: ["Finca: caney", "Finca: casa y portón con candado", "Tienda del pu
 
 ## 11. Informe Award-Ready Gate
 ```
-GATE S03 · v6
-Rúbrica R1 5 · R2 5 · R3 5 · R4 4 · R5 5 · R6 5 · R7 5 · R8 5 · R9 5 · R10 5 · Media 4,9
+GATE S03 · v7
+Rúbrica R1 4 · R2 5 · R3 5 · R4 5 · R5 5 · R6 5 · R7 4 · R8 4 · R9 5 · R10 5 · Media 4,7
+Calibración v7 (bajada honesta):
+  - R1 4: las líneas nuevas de Julián (E5) y Lucía (E9) tocan S02, todavía sin aprobar;
+  - R7 4: «Yo tampoco lo llamé a usted» puede leerse como moraleja si se actúa con énfasis;
+  - R8 4: E9 tiene cinco tiempos en 3:30; si el rodaje lo comprime más, la memoria pierde aire.
 Checklist: 21/21
 Mejoras: verosimilitud de Efraín (punto de vista), finanzas reales (crédito saldado, hipoteca sin levantar,
   predial, giro), clímax con memoria concreta, desenlace con calidez sin reconciliación explícita.
-Proporciones: el Acto III empieza al ~58 % (en lugar del ~75 %). Es una asimetría deliberada, pedida por el informe:
-  el peso pasa al desenlace. La minitrama lo admite, pero el Acto I queda muy comprimido (PP1 al 18 %).
-R4 = 4: E9 dura 4:30 y lleva crisis, clímax y regreso. Es la escena de más riesgo, ahora por exceso de
-  palabra más que por monotonía.
+Proporciones (v7): planteamiento 27 %, confrontación 40 %, desenlace 33 %. PP1 al 23 %, punto medio al 43 %.
+  El final pesa más que en un corto clásico (25 %) por decisión del autor, sin ocupar la mitad.
+R4 = 5 (v7): E9 baja a 3:30 con cinco tiempos medidos. Menos palabra, más silencio.
 Riesgo de tono (nuevo): el giro hacia la calidez puede deslizarse al sentimentalismo. Guardas:
   - Ramiro no nombra emociones;
   - "mañana" es un hecho de esa noche, no una moraleja;
   - no hay abrazo;
   - la venta queda abierta.
 Calibración: autoevaluación no sustituye lectura externa (ORQUESTADOR §5b).
-Veredicto: APROBABLE · EXCELENTE, con el riesgo de tono declarado.
+Veredicto: APROBADA por el autor (2026-12-03). Riesgo de tono declarado para el guion y el rodaje: la línea de Lucía, casi para ella.
 ```
 
 ## 12. Handoff
 - **Diálogo clave fijado:**
   - E2: «Su hermano estuvo en mi casa con el negocio hablado, pero a última hora dijo que tenía que subir primero a la finca a hablar con usted antes de firmar. Y en esa bajada se mató en la curva.» / «Pa' firmar piden levantar la hipoteca y la sucesión. Y eso lo tiene usted.»
-  - E5: «¿Y el crédito de los abonos? ¿Y lo de mi apá? ¿Quién paga eso desde Bucaramanga?», «Yo no firmo sin hablar con usted» y «¡Ábrame, que soy yo! Se me quedaron los papeles… quiero hablar con usted.»
+  - E5: «¿Y el crédito de los abonos? ¿Y lo de mi apá? ¿Quién paga eso desde Bucaramanga?», «Usted se quedó porque no fue capaz de irse» (Julián, nueva en v7), «Yo no firmo sin hablar con usted» y «¡Ábrame, que soy yo! Se me quedaron los papeles… quiero hablar con usted.»
   - E8: «No pienso volver», «¿Diez años y ahora me los trae de afán?», «Usted mandaba esa plata como quien paga una multa para no tener que verme la cara» y «Yo necesito esa plata ahora, no un giro cada mes.»
   - E9:
     - «Esa noche él subió a hablar con usted. ¿Usted le abrió?»;
@@ -210,13 +261,26 @@ Veredicto: APROBABLE · EXCELENTE, con el riesgo de tono declarado.
     - «Subió a avisarle que vendía. Ya lo había decidido.»;
     - «Yo estaba detrás de la puerta. Con las llaves así, apretadas. Esperando que rogara un poquito más.»;
     - «Yo pensé: mañana bajo y hablamos.»;
+    - «Yo tampoco lo llamé a usted. Diez años.» (Lucía, nueva en v7);
     - «Súbase.»
   - E10: «Julián ensartaba torcido. Y silbando.»
 - **Decisiones del autor (2026-12-03):** aprobado el nombre «Julián» en E10; aprobado el tinto (no la notaría); se mantiene la ficha de 15–18 min.
+- **Decisiones del autor (2026-12-03, v7):** aprobadas la proporción 27/40/33, la réplica de Julián en E5 y la línea de Lucía en E9; cierre sin texto en pantalla. «Este es el final.»
 - **Preguntas para el autor (resueltas):**
-  1. ¿Aprueba que Ramiro diga el nombre de su hermano por primera vez en E10 (propuesta propia)?
-  2. Alternativa del informe para E10: «¿Me acompaña a la notaría?» en lugar del tinto. Cierra más (como la bendición que su padre no tuvo), pero inclina la venta hacia el sí. Se dejó el tinto.
-  3. **Verificar con un notario local:** cancelación de una hipoteca a favor del Banco Agrario ya saldada y sucesión de un copropietario fallecido, para la venta de su cuota parte. Es solo el término exacto; el sentido no cambia.
+  1. ¿Aprueba la nueva proporción (27 % / 40 % / 33 %) y el desenlace en 5:30?
+  2. ¿Aprueba la réplica de Julián en E5, «Usted se quedó porque no fue capaz de irse»? Hace la pelea mutua, pero endurece a Julián (cambio menor en S02).
+  3. ¿Aprueba la línea de Lucía en E9, «Yo tampoco lo llamé a usted. Diez años.»? Es el puente de identificación del público. El riesgo es que suene a moraleja si se actúa con énfasis: debe decirse casi para ella.
+  4. ¿Cierre sin texto en pantalla, o con una dedicatoria de solo un nombre?
+  5. (Pendiente desde v6) **Verificar con un notario local:** cancelación de una hipoteca a favor del Banco Agrario ya saldada y sucesión de un copropietario fallecido, para la venta de su cuota parte. Es solo el término exacto; el sentido no cambia.
+
+## Cambios respecto a v6
+| Escena | Cambio | Motivo |
+|---|---|---|
+| Todas | Redistribución: desenlace del 42 % al 33 % (de 7:00 a 5:30); planteamiento y confrontación ganan aire | Pedido del autor |
+| E1 | Se siembra la aguja vieja de Julián (Ramiro la mira y no la toca) | Pago en E10 |
+| E5 | Pelea mutua: Julián devuelve «Usted se quedó porque no fue capaz de irse» | Identificación: nadie es el villano |
+| E9 | 3:30 en cinco tiempos medidos; «mañana bajo y hablamos» como centro; Lucía: «Yo tampoco lo llamé a usted. Diez años.» | Identificación: la pelea entre vivos se puede arreglar |
+| E10 | 2:00; Ramiro descuelga la aguja que no tocó en E1 | Pago; reparación pequeña y posible |
 
 ## Cambios respecto a v5
 | Escena | Cambio | Nota |

@@ -1,7 +1,7 @@
 ---
 skill: s02_personajes
 proyecto: "caney"
-version: v6
+version: v7
 estado: aprobado
 modo: iteracion
 hereda_de_s01:
@@ -412,3 +412,11 @@ Notas para subir a 5:
 | Lucía | Ya no paga el predial ni recibe sobres: recibe giros y devuelve los comprobantes («como quien paga una multa…»). Necesita la plata ahora. Infiere que su papá subió a avisar que vendía. Escucha sin rencor, lo devuelve en la moto, recibe los papeles sin condiciones y se queda al tinto sin prometer nada |
 | Julián | Quería la **bendición** de su hermano; tenía el negocio hablado con Efraín; ensartaba torcido y silbando; su aguja de mango tallado |
 | Don Efraín | Solo sabe lo de su casa: Julián subió a hablar antes de firmar y murió en la bajada. Papeles: hipoteca sin levantar y sucesión |
+
+
+## Cambios respecto a v6 (alineación con S03 v7, aprobada por el autor)
+| Personaje | Cambio |
+|---|---|
+| Julián | En la pelea también hiere: **«Usted se quedó porque no fue capaz de irse.»** La pelea es mutua y banal; nadie es el villano. Luego, ya en la puerta y bajando la voz: «Yo no firmo sin hablar con usted» |
+| Lucía | Tras la confesión, casi para ella: **«Yo tampoco lo llamé a usted. Diez años.»** Su propio "mañana": la culpa se comparte y la pelea entre los vivos se puede arreglar. Debe decirse sin énfasis, nunca como moraleja |
+| Ramiro | En E1 mira de reojo la aguja de Julián y no la toca; en E10 la descuelga antes de nombrarlo |

@@ -26,19 +26,18 @@ En Los Santos, Santander, Ramiro, tabacalero de 55 años, guarda en una lata las
 - **Tono:** drama de culpa y restitución; contenido hasta el clímax, cálido en el desenlace; sin melodrama
 - **Sinopsis aprobada (una página):** `01_sinopsis/final.md` · `Caney_sinopsis_v7.pdf`
 
-## 02 · Personajes — `estado: aprobado` · `v6` · 2026-12-03 · aprobó: autor
+## 02 · Personajes — `estado: aprobado` · `v7` · 2026-12-03 · aprobó: autor
 - **Ramiro** (protagonista): no le abrió el portón a su hermano teniendo las llaves en la mano; guarda la llave y los papeles; paga el predial y gira a Lucía sin llamarla. Dice «Julián» por primera vez al final.
-- **Lucía** (antagonista relacional): necesita los papeles para vender; trae la caja de su papá; devuelve los comprobantes de los giros; escucha sin rencor.
-- **Julián** (recuerdo): quería la bendición de su hermano para vender; «¡Ábrame, que soy yo!»; ensartaba torcido y silbando.
+- **Lucía** (antagonista relacional): necesita los papeles para vender; trae la caja de su papá; devuelve los comprobantes de los giros; escucha sin rencor; «Yo tampoco lo llamé a usted. Diez años.»
+- **Julián** (recuerdo): quería la bendición de su hermano para vender; en la pelea también hirió («Usted se quedó porque no fue capaz de irse»); «¡Ábrame, que soy yo!»; ensartaba torcido y silbando.
 - **Don Efraín**: pragmático; solo sabe que Julián subió a hablar antes de firmar.
-- Documento de lectura: `02_personajes/Caney_personajes_v6.pdf`
+- Documento de lectura: `02_personajes/Caney_personajes_v7.pdf`
 
-## 03 · Arquitectura de Historia — `estado: aprobado` · `v6` · 2026-12-03 · aprobó: autor
+## 03 · Arquitectura de Historia — `estado: aprobado` · `v7` · 2026-12-03 · aprobó: autor
 - **Forma:** minitrama, final abierto (la venta); ≈ 17:30 con créditos; 10 escenas.
 - **Anclajes:** incidente (E2, Efraín) · PP1 (E4, golpes en el portón) · recuerdo (E5) · punto medio (E6, abre el portón) · PP2 (E8, la cruz) · crisis y clímax (E9, la última conversación) · resolución (E10, el tinto con el portón abierto).
 - **Decisiones del autor:** nombre «Julián» en E10; el tinto (no la notaría); ficha de 15–18 min.
-- **Escaleta aprobada:** `03_historia/final.md` · `Caney_escaleta_v6_comentarios.pdf`
-- **En revisión (no aprobada):** `03_historia/v7.md` · `Caney_escaleta_v7_comentarios.pdf`: desenlace al 33 % y diseño de identificación del público. El Bible sigue en v6 hasta que el autor la apruebe.
+- **Escaleta aprobada:** `03_historia/final.md` · `Caney_escaleta_v7_comentarios.pdf` · desenlace 33 % (5:30), ≈17:25 con créditos, cierre sin texto
 - **Pendiente:** verificar con un notario los documentos (cancelación de hipoteca saldada, sucesión) para el término exacto.
 
 ## Registro de continuidad
@@ -54,3 +53,5 @@ En Los Santos, Santander, Ramiro, tabacalero de 55 años, guarda en una lata las
 | 2026-12-03 | S01 | v7 | Sinopsis aprobada (premisa del portón; cuatro informes integrados) | autor |
 | 2026-12-03 | S02 | v6 | Personajes aprobados | autor |
 | 2026-12-03 | S03 | v6 | Escaleta aprobada; nombre en E10, tinto, ficha 15–18 | autor |
+| 2026-12-03 | S03 | v7 | Escaleta final: tiempos 27/40/33; pelea mutua; «Yo tampoco lo llamé a usted»; aguja E1→E10; sin texto final | autor |
+| 2026-12-03 | S02 | v7 | Personajes alineados con S03 v7 | autor |
