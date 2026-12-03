@@ -38,6 +38,7 @@ En Los Santos, Santander, Ramiro, tabacalero de 55 años, guarda en una lata las
 - **Anclajes:** incidente (E2, Efraín) · PP1 (E4, golpes en el portón) · recuerdo (E5) · punto medio (E6, abre el portón) · PP2 (E8, la cruz) · crisis y clímax (E9, la última conversación) · resolución (E10, el tinto con el portón abierto).
 - **Decisiones del autor:** nombre «Julián» en E10; el tinto (no la notaría); ficha de 15–18 min.
 - **Escaleta aprobada:** `03_historia/final.md` · `Caney_escaleta_v6_comentarios.pdf`
+- **En revisión (no aprobada):** `03_historia/v7.md` · `Caney_escaleta_v7_comentarios.pdf`: desenlace al 33 % y diseño de identificación del público. El Bible sigue en v6 hasta que el autor la apruebe.
 - **Pendiente:** verificar con un notario los documentos (cancelación de hipoteca saldada, sucesión) para el término exacto.
 
 ## Registro de continuidad

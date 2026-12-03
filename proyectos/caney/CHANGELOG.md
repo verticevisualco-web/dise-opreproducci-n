@@ -25,3 +25,4 @@
 | 2026-12-03 | S01 | v7 | APROBADA → final.md | Tras cuatro informes de script doctoring | autor |
 | 2026-12-03 | S02 | v6 | APROBADA → final.md | — | autor |
 | 2026-12-03 | S03 | v6 | APROBADA → final.md | Nombre «Julián» en E10, tinto, ficha 15–18 min | autor |
+| 2026-12-03 | S03 | v7 | Pedido del autor: desenlace del 42 % al 33 % (5:30); pelea mutua en E5; aguja sembrada en E1; «Yo tampoco lo llamé a usted» en E9; sin texto final | Gate 4,7 · 21/21 | pendiente |
