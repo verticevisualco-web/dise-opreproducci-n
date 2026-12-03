@@ -22,3 +22,6 @@
 | 2026-12-03 | S03 | v5 | Tercer informe: caja de Bucaramanga (no la chaqueta del muerto), camión fuera de campo, confesión en tres tiempos sin el estudio, partida de Lucía y espera al amanecer | Gate 4,9 · 21/21 | pendiente |
 | 2026-12-03 | S01 | v6 | Sinopsis alineada; una página (23 líneas) | — | pendiente |
 | 2026-12-03 | S02 | v5 | Personajes alineados | — | pendiente |
+| 2026-12-03 | S01 | v7 | APROBADA → final.md | Tras cuatro informes de script doctoring | autor |
+| 2026-12-03 | S02 | v6 | APROBADA → final.md | — | autor |
+| 2026-12-03 | S03 | v6 | APROBADA → final.md | Nombre «Julián» en E10, tinto, ficha 15–18 min | autor |

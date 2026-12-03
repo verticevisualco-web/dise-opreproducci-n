@@ -3,7 +3,7 @@
     "titulo": "Caney",
     "slug": "caney",
     "creado": "2026-12-01",
-    "actualizado": "2026-12-01"
+    "actualizado": "2026-12-03"
   },
   "ficha": {
     "formato": "Cortometraje de ficción",
@@ -23,36 +23,36 @@
     ],
     "tecnica": "Live action (supuesto)"
   },
-  "resumen_vivo": "En Los Santos, Santander, Ramiro, tabacalero de 55 años, trabaja solo la finca que se niega a vender y guarda cargado el celular con el que, hace diez años, dejó sonar la última llamada de su hermano Julián, muerto esa noche en la vía al cañón. Cuando la hija de Julián, Lucía, duda si vender su mitad, el celular suena con el nombre del muerto. Es Lucía, que lo obliga a decir por primera vez lo que calló. Suspenso contenido, sin sobrenatural: culpa, lluvia, caney y silencio.",
+  "resumen_vivo": "En Los Santos, Santander, Ramiro, tabacalero de 55 años, guarda en una lata las llaves del portón y los papeles que su hermano Julián volvió a buscar la noche en que murió: esa noche no le abrió. Diez años después, Lucía, hija de Julián, necesita esos papeles para firmar la venta de su mitad y golpea el mismo portón. Ramiro abre, la sigue hasta la cruz de la curva y, a pedazos, cuenta lo que nunca dijo. Al amanecer le entrega los papeles sin condiciones, nombra por primera vez a su hermano y comparten un tinto frente al portón abierto. Drama de culpa y restitución, contenido y cálido; la venta queda abierta.",
   "skills": {
     "s01_sinopsis": {
-      "estado": "desactualizado",
-      "version": "v2",
+      "estado": "aprobado",
+      "version": "v7",
       "archivo": "01_sinopsis/final.md",
-      "puntuacion_gate": 4.4,
-      "fecha_aprobacion": "2026-12-01",
+      "puntuacion_gate": 4.9,
+      "fecha_aprobacion": "2026-12-03",
       "aprobado_por": "autor",
-      "logline": "Diez años después de dejar sonar la última llamada de su hermano, la noche en que este murió en la vía al cañón, un tabacalero de Los Santos que se niega a vender su finca recibe una llamada con el nombre de Julián en la pantalla.",
-      "pregunta_dramatica": "¿Contestará Ramiro, esta vez, la pregunta que lleva diez años sin responder?",
+      "logline": "Diez años después de no abrirle el portón a su hermano la noche en que murió, un tabacalero de Los Santos oye, la víspera de que su sobrina firme la venta de la finca, que alguien golpea ese mismo portón.",
+      "pregunta_dramatica": "¿Abrirá Ramiro, esta vez, lo que lleva diez años cerrado?",
       "idea_controladora": "La tierra deja de ser una carga solitaria cuando el silencio que la custodia se rompe.",
       "motor_dramatico": {
-        "protagonista_funcion": "Ramiro, tabacalero de 55 años: el hermano que no contestó.",
+        "protagonista_funcion": "Ramiro, tabacalero de 55 años: el hermano que no abrió.",
         "deseo_concreto": "Que la finca no se venda.",
         "fuerza_oposicion": "Don Efraín; Lucía, que puede vender su mitad; la culpa.",
         "apuesta": "La mitad de la finca y el último vínculo con la familia de Julián.",
-        "reloj_o_presion": "Lucía está a punto de decidir si vende.",
+        "reloj_o_presion": "Lucía firma mañana y necesita los papeles (hipoteca sin levantar, sucesión) que Ramiro retuvo diez años.",
         "conflicto_niveles": {
           "externo": "La presión de compra sobre la tierra.",
           "relacional": "Lucía exige saber por qué no contestó.",
           "interno": "La culpa por la llamada que dejó sonar."
         }
       },
-      "gancho_ironia": "El celular que Ramiro mantiene cargado diez años para una llamada que ya no puede llegar suena, y contestarlo lo obliga a decir lo que nunca dijo.",
-      "angulo_original": "Es como una historia de llamadas de un muerto, pero quien llama es la heredera, que usa la voz del pasado para decidir el futuro de la tierra.",
+      "gancho_ironia": "El hombre que guarda en una lata las llaves y los papeles que su hermano volvió a buscar la noche en que murió tiene que abrir el mismo portón para entregárselos a la hija que viene a vender.",
+      "angulo_original": "Es como una historia de alguien que golpea a la puerta desde el pasado, pero quien golpea es la heredera, que necesita los mismos papeles que el muerto volvió a buscar.",
       "sinopsis_corta": "En la Mesa de Los Santos, Ramiro ensarta tabaco solo en el caney de la finca que se niega a vender. En una lata guarda un celular viejo, siempre cargado: el de la noche en que su hermano Julián lo llamó y él lo dejó sonar. Esa noche Julián se salió de la vía al cañón. Diez años después, mientras un comprador de tierras ronda la finca y la hija de Julián duda si vender su mitad, una tormenta corta la luz y el celular de la lata suena. En la pantalla dice «Julián».",
-      "sinopsis_larga": "En Los Santos, Santander, sobre el cañón del Chicamocha, Ramiro, un tabacalero de cincuenta y cinco años, ensarta solo las hojas de la cosecha en el caney de la finca que heredó con su hermano y que se niega a vender. Antes de empezar abre una lata, saca un celular viejo de botones, comprueba que tenga batería y lo vuelve a guardar.\n\nDiez años antes, Julián, el hermano menor, quiere venderle la finca a Don Efraín, un vecino que cambió el tabaco por lotes de recreo, para pagarle el estudio a su hija. Ramiro se niega y Julián se va furioso en la moto. Esa noche el celular vibra sobre la mesa: «Julián». Ramiro lo deja sonar. Al amanecer lo encuentran: se salió de la vía al cañón. Nadie sabe de la llamada.\n\nHoy, Don Efraín vuelve con la misma oferta. Ya habló con Lucía, la hija de Julián, dueña de la otra mitad, y ella está pensando en vender. Ramiro lo echa.\n\nDe noche, una tormenta corta la luz y el celular de la lata suena: «Julián». No contesta. Vuelve a sonar. El caney cruje y las hojas colgadas se mecen con el viento. A la tercera, contesta: una respiración, la lluvia y la frase con la que Julián llegaba de noche: «Ábrame, que soy yo». La llamada se corta. Ramiro sale hacia la curva que lleva diez años esquivando.\n\nEn la curva se acerca la luz de una moto. Es Lucía, con la chaqueta de su papá. Nunca dejó de pagar la línea de Julián, y le muestra el teléfono de esa noche: la última llamada, a Ramiro, sin respuesta. Llamó desde ahí, antes de decidir si vende su mitad.\n\n«¿Por qué no contestó?», le pregunta. Ramiro empieza a decir que esa noche dormía. Se calla. Y por primera vez dice en voz alta el nombre de su hermano y la verdad: vio la llamada y la dejó sonar, por rabia y por orgullo.\n\nAl amanecer, Lucía y Ramiro ensartan tabaco juntos, en silencio. Ramiro saca el celular de la lata, lo apaga y lo deja ahí. Lucía no dice si va a vender. Ramiro ya no ensarta solo.",
+      "sinopsis_larga": "En Los Santos, Santander, sobre el cañón del Chicamocha, Ramiro, tabacalero de cincuenta y cinco años, ensarta solo en el caney de la finca que heredó con su hermano y no quiere vender.\n\nDon Efraín, vecino que cambió el tabaco por lotes de recreo, le avisa: Lucía, hija de Julián, el hermano muerto, firma mañana la venta de su mitad. Diez años atrás, Julián subió a hablar con Ramiro antes de firmar y en la bajada se mató. Para firmar faltan la hipoteca levantada y la sucesión, y esos papeles los tiene Ramiro. De noche, en la tormenta, una moto se detiene en el portón. Una llave que no gira, golpes. Ramiro no sale.\n\nDiez años antes, Julián quiere vender para el estudio de su hija; Ramiro le echa en cara el crédito de los abonos y al padre enfermo. «Yo no firmo sin hablar con usted», dice, y se va. Luego golpea el portón: «¡Ábrame, que soy yo!». Ramiro tiene las llaves en la mano y no abre.\n\nVuelven los golpes. Esta vez Ramiro abre. Una nota pide los papeles; una moto baja hacia la curva. Ramiro la sigue con la carpeta bajo la ruana, para entregarla y acabar. Junto a la cruz, Lucía le devuelve la llave. No recibe la carpeta: le pone en la mano los comprobantes de los giros que le mandó diez años sin llamarla.\n\n«¿Usted le abrió?» Ramiro se excusa. Lucía cree que su papá subió a avisar que vendía. Entonces Ramiro cuenta la última conversación: lo que le echó en cara, la bendición que su hermano le pedía, las llaves apretadas tras la puerta esperando que rogara un poco más. Pensó que hablarían mañana. Llora callado. Lucía lo escucha sin rencor y lo devuelve en la moto.\n\nAl amanecer, Ramiro deja la carpeta sobre la mesa, sin condiciones. Ante una aguja vieja dice por primera vez el nombre de su hermano: Julián ensartaba torcido, y silbando. Lucía guarda los papeles sin prometer nada y se queda a tomar el tinto con él, frente al portón abierto.",
       "tono": {
-        "registro": "Suspenso contenido de raíz realista",
+        "registro": "Drama de culpa y restitución tardía: contenido hasta el clímax, cálido en el desenlace, sin melodrama.",
         "es": [
           "suspenso de oído y de lluvia",
           "drama de herencia campesina santandereana",
@@ -66,16 +66,15 @@
         "comparables": [
           "La tierra y la sombra (César Acevedo, 2015)"
         ],
-        "imagen_central": "Ramiro y Lucía ensartan tabaco juntos al amanecer en el caney mientras el celular apagado queda en la lata."
-      },
-      "nota": "v6 en revisión (tercer informe)"
+        "imagen_central": "Al amanecer, tío y sobrina toman tinto frente al portón abierto; en la mesa, la carpeta que ya es de ella."
+      }
     },
     "s02_personajes": {
-      "estado": "desactualizado",
-      "version": "v1",
+      "estado": "aprobado",
+      "version": "v6",
       "archivo": "02_personajes/final.md",
       "puntuacion_gate": 4.5,
-      "fecha_aprobacion": "2026-12-01",
+      "fecha_aprobacion": "2026-12-03",
       "aprobado_por": "autor",
       "elenco": [
         {
@@ -122,14 +121,22 @@
         "contradictorio": "La mentira",
         "negacion_de_la_negacion": "El autoengaño",
         "alcance_en_esta_obra": "Contradictorio"
-      },
-      "nota": "v5 en revisión (tercer informe)"
+      }
     },
     "s03_historia": {
-      "estado": "en_revision",
-      "version": "v5",
-      "archivo": "03_historia/v5.md",
-      "puntuacion_gate": 4.9
+      "estado": "aprobado",
+      "version": "v6",
+      "archivo": "03_historia/final.md",
+      "puntuacion_gate": 4.9,
+      "fecha_aprobacion": "2026-12-03",
+      "aprobado_por": "autor",
+      "forma": "minitrama",
+      "final_tipo": "abierto",
+      "actos": 3,
+      "pregunta_dramatica": "¿Abrirá Ramiro, esta vez, lo que lleva diez años cerrado?",
+      "columna_vertebral": "Que la finca no se venda (consciente) / decir por fin lo que se le quedó atravesado con su hermano (inconsciente).",
+      "escena_obligatoria": "Ramiro frente a Lucía, en la cruz de la curva, la noche antes de la firma, obligado a contar qué pasó en el portón.",
+      "duracion_estimada_min": 17.5
     }
   },
   "continuidad": []

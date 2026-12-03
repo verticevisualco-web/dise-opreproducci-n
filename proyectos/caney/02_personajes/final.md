@@ -1,9 +1,9 @@
 ---
 skill: s02_personajes
 proyecto: "caney"
-version: v1
-estado: en_revision
-modo: desde_personajes_del_autor
+version: v6
+estado: aprobado
+modo: iteracion
 hereda_de_s01:
   deseo_concreto: "Que la finca no se venda."
   fuerza_oposicion: "Don Efraín; Lucía, que puede vender su mitad; la culpa."
@@ -27,7 +27,7 @@ elenco:
     mascara: "Viejo hosco, terco y orgulloso, que no vende por avaricia o por necedad."
     verdadero_caracter: "Un penitente leal hasta la autodestrucción, capaz de ternura en secreto."
     contradiccion: "Guarda todo (la tierra, el celular, el silencio) y con eso pierde lo que quiere guardar."
-    arco: { inicio: "Ensarta solo; revisa la batería del celular de la lata.", escalones: ["Efraín: Lucía venderá → lo echa (el silencio se endurece)", "El celular suena con «Julián» → no contesta dos veces; a la tercera, contesta", "Sale hacia la curva que lleva diez años esquivando"], crisis: "Ante Lucía: mentir («no lo vi») para protegerse o decir la verdad y arriesgarse a perderla a ella y a la finca.", final: "Ensarta con Lucía en silencio y apaga el celular.", tipo: "comportamiento y actitud", grado: "moderado" }
+    arco: { inicio: "Ensarta solo; revisa la batería del celular de la lata.", escalones: ["Efraín: Lucía venderá → lo echa (el silencio se endurece)", "El celular suena con «Julián» → no contesta dos veces; a la tercera, contesta", "Sale hacia la curva que lleva diez años esquivando"], crisis: "Ante Lucía: mentir («no lo vi») para protegerse o decir la verdad, incluida la que le da a ella la razón para vender («Él quería vender por usted»).", final: "Ensarta con Lucía; ella deja el teléfono de Julián en la lata junto al suyo; él apaga el suyo.", tipo: "comportamiento y actitud", grado: "moderado" }
     rasgos_filmables: ["manos oscurecidas por la goma de la hoja", "la lata con el celular de botones", "da un rodeo por la trocha para no pasar por la curva", "el sobre con la plata de Lucía", "recarga cada mes una línea a la que nadie llama"]
     voz: "Monosílabos, «usted» con todos, frases cerradas como portones. Nunca dice el nombre de Julián."
   - nombre: "Lucía"
@@ -70,7 +70,7 @@ elenco:
     voz: "Rápido, bromista, «mano». Su frase al llegar de noche: «Ábrame, que soy yo.»"
   - nombre: "Don Efraín"
     nivel: secundario
-    funcion: "Presión del mercado de tierras; catalizador (motivación inmediata); el que sabe algo de esa noche."
+    funcion: "Presión del mercado de tierras; catalizador; el que sabe que Julián no firmó esa noche y quería hablar con Ramiro."
     rol: "activo influenciador; modificador"
     actante: "oponente (externo)"
     arquetipo: "el comprador de tierras"
@@ -95,7 +95,9 @@ antagonismo:
   alcance_en_esta_obra: "Contradictorio: la crisis es la tentación de mentirle a Lucía; el autoengaño es la conducta de partida."
 ---
 
-# Caney — Diseño de Personajes · v1
+# Caney — Diseño de Personajes · v6
+
+> **Esta versión integra los cuatro informes de script doctoring (sobre las escaletas v2 a v5).** Donde el texto heredado contradiga las tablas de cambios del final, **prevalecen las tablas**, y la de v3→v4 sobre la de v2→v3. El documento de lectura `Caney_personajes_v6.pdf` está escrito en limpio y es la referencia.
 
 ## 0. Herencia y censo
 - **Hereda de S01 (aprobada v1):**
@@ -183,8 +185,8 @@ antagonismo:
 | Escalón 2 | Suena el celular con el nombre «Julián» → no contesta dos veces (repite la herida); a la tercera contesta. Es la primera fisura en el silencio. |
 | Escalón 3 | Oye «Ábrame, que soy yo» → sale hacia la curva que esquiva desde hace diez años. Primera vez que va hacia el dolor en lugar de rodearlo. |
 | Revelación | En la curva no hay un fantasma: está Lucía. El hombre "terco" vino corriendo bajo la lluvia. |
-| Crisis (la decisión más difícil) | «¿Por qué no contestó?». Puede mentir («no lo vi», «estaba dormido»), que lo protege y quizá conserva a Lucía, o decir la verdad, que lo condena y puede empujarla a vender. **Elige la verdad.** |
-| Estado final (imagen) | Ensarta con Lucía, en silencio, al amanecer. Saca el celular, lo apaga y lo deja en la lata. |
+| Crisis (la decisión más difícil) | «¿Por qué no contestó?». Puede mentir («no lo vi», «estaba dormido»), que lo protege y quizá conserva a Lucía, o decir la verdad, que lo condena. **Elige la verdad, y la completa con la parte que más le cuesta:** «Él quería vender por usted», que le da a Lucía la razón para vender. |
+| Estado final (imagen) | Ensarta con Lucía, al amanecer. Ella deja el teléfono de Julián en la lata, junto al suyo; él apaga el suyo. |
 | Tipo / grado | Comportamiento (de callar a decir) y actitud (de custodiar solo a compartir). **Moderado:** no se vuelve otro hombre; dice una sola frase y deja de cargar una batería. |
 
 ### 1.7 Exteriorización y voz
@@ -258,7 +260,7 @@ antagonismo:
 - **La frase que solo él decía**, al llegar de noche al portón: **«Ábrame, que soy yo.»** Esto responde a la pregunta abierta de S01. Es la frase que Lucía dice por el teléfono, y nombra exactamente lo que Ramiro no hizo esa noche.
 
 ### 3.2 Don Efraín
-- **Función:** presión del mercado de tierras y catalizador del incidente. Además, propongo ampliarla: **es quien sabe algo de esa noche**. Julián salió de su casa esa noche **sin firmar**, diciendo que "primero hablaba con el hermano".
+- **Función:** presión del mercado de tierras y catalizador del incidente. Además **es quien sabe algo de esa noche** (aprobado en v2): Julián salió de su casa **sin firmar**, diciendo que "primero hablaba con el hermano". Lo usa como munición en la escena 2 de S03: «Esa noche su hermano no firmó. Dijo que primero hablaba con usted.»
   - Esto responde a la pregunta abierta de S01.
   - Cuándo y cómo se revela lo decide la S03. Si se usa, convierte la llamada que Ramiro ignoró en la llamada en la que quizá Julián iba a ceder.
   - Lo marco como **propuesta**: sube la culpa de Ramiro antes de la llamada, pero añade información a una historia de 15–18 minutos.
@@ -361,4 +363,52 @@ Notas para subir a 5:
 |---|---|---|
 | Sinopsis larga, bloque de la revelación | «Recuperó la línea de Julián» → «Nunca dejó de pagar la línea de su papá» | **Verosimilitud:** en Colombia, una línea inactiva diez años normalmente se da de baja y su número se reasigna, así que "recuperarla" es difícil de creer. **Dramático:** crea el espejo con el celular cargado de Ramiro y rompe el arquetipo de Lucía. Mismo número de palabras aproximado; no altera la página. |
 
-*Cambios respecto a v(N-1): no aplica (primera versión).*
+## Cambios respecto a v1
+| Cambio | Motivo |
+|---|---|
+| Don Efraín sabe que Julián no firmó y lo revela | Aprobado por el autor; refuerza el escalón 1 del arco (nota P6) |
+| La crisis de Ramiro incluye «Él quería vender por usted» | Aprobado; la verdad le cuesta la finca (P6 y P8) |
+| Imagen final: los dos teléfonos juntos en la lata | S03 v2 |
+| La solicitud de cambio de la línea pagada está aplicada en S01 v2–v3 | Aprobada |
+
+
+## Cambios respecto a v2 (informe de script doctoring)
+| Personaje | Cambio | Nota del informe |
+|---|---|---|
+| Ramiro | Herida con ambigüedad moral: también calló por **resentimiento** (deuda del Banco Agrario, padre enfermo; Julián se iba) | E5 |
+| Ramiro | Confesión podada: «Vi el nombre en la pantalla. No contesté.» + lo que sabía (Julián no firmaría sin su palabra; la plata era para el estudio). Sin "rabia" ni "orgullo" | C, E9 |
+| Ramiro | **Nunca dice el nombre de Julián, ni siquiera en la confesión** (antes lo decía por primera vez en el clímax) | Coherencia con la poda |
+| Lucía | **Necesidad material**: el predial, Bucaramanga, media finca que no siembra; el sobre no alcanza | B |
+| Lucía | **Sin trampa**: la noche antes de firmar va a la cruz por primera vez y marca el último número para ver si existe; no espera a nadie. Desaparece la conducta "prueba en vez de preguntar" como motor del encuentro | A, E8 |
+| Lucía | Cierre: no ensarta; deja el teléfono y se queda en el umbral, con goma en los dedos | E10 |
+| Lucía | Frase de muestra: «Lo del sobre no alcanza ni pa'l predial» | B |
+| Julián | «Yo no firmo sin hablar con usted». «¡Ábrame, que soy yo!» solo en el recuerdo; su voz nunca en el presente | E4–E6, E5 |
+| Don Efraín | Pragmático, no moraliza: «Eso ya estaba hablado con su hermano. La muchacha solo va a cerrar lo que él dejó abierto»; ya no dice «quería hablar con usted» | E2 |
+
+
+## Cambios respecto a v3 (segundo informe: del teléfono al portón)
+| Personaje | Cambio |
+|---|---|
+| Todos | **No hay teléfonos ni líneas.** El dispositivo es el portón (candado, golpes), las llaves, los papeles (escrituras, sucesión, paz y salvo, recibos del Banco Agrario) y la libreta de cuentas de Julián |
+| Ramiro | Guarda en la lata las llaves y la carpeta de papeles; paga la cuota y el predial a nombre de los dos hermanos. Herida: no abrió el portón teniendo las llaves en la mano. Creencia: «Lo que uno no abre, no se lo pueden quitar». Poder: tiene los papeles. Final: los deja sobre la mesa. Gesto: el pulgar sobre el candado |
+| Lucía | Ya no paga ninguna línea. Guardó diez años la llave de su papá; la libreta estaba en el bolsillo de la chaqueta. Golpea el portón para pedir los papeles y baja a la cruz. Devuelve la llave: «No pienso volver». Pregunta, no acusa: «¿Usted le abrió?». Contradicción: quiere vender y guardó la llave de un portón al que no volvió |
+| Julián | «¡Ábrame, que soy yo! Se me quedaron los papeles… quiero hablar con usted.» Volvió por los papeles y para hablar |
+| Don Efraín | Sabe que Julián se devolvió por los papeles; recuerda a Ramiro, sin querer, su poder: «Y eso lo tiene usted» |
+
+
+## Cambios respecto a v4 (tercer informe)
+| Personaje | Cambio |
+|---|---|
+| Ramiro | Paga solo la cuota del Banco Agrario (no el predial). Guarda la sucesión y el paz y salvo del banco. Sale a **entregar** la carpeta para acabar rápido, no a confesar. Confiesa por fricción (excusa → injusticia contra el hermano → hecho seco) y **sin el dato del estudio**: solo su falta, para limpiar el nombre de Julián |
+| Lucía | Su propia chaqueta impermeable. Trae una **caja de lata pequeña** que su papá dejó en Bucaramanga: libreta, cédula vieja, llave. Paga el predial desde Bucaramanga. No recibe la carpeta de inmediato; pregunta por la deuda y los sobres; endurece («Él ya había decidido vender»); se lleva los papeles; vuelve al amanecer y deja la libreta. **Sin reacción** al final (se retira el gesto de la goma) |
+| Julián | Esa noche **no llevaba su llave** (estaba en la caja de Bucaramanga): por eso tuvo que golpear |
+| Don Efraín | «Pa' firmar piden la sucesión y el paz y salvo del banco. Y eso lo tiene usted» |
+
+
+## Cambios respecto a v5 (cuarto informe)
+| Personaje | Cambio |
+|---|---|
+| Ramiro | Finanzas reales: crédito de insumos saldado solo; **nunca levantó la hipoteca ni hizo la sucesión** para que no se partiera; paga el predial de toda la finca y hace un giro mensual a Lucía, sin llamarla. Confesión como **memoria concreta** (la bendición, el crédito que le echó en cara, las llaves apretadas «esperando que rogara un poquito más», «mañana bajo y hablamos»); llora en silencio. **Dice «Julián» por primera vez en E10**, en un recuerdo cálido (propuesta propia) |
+| Lucía | Ya no paga el predial ni recibe sobres: recibe giros y devuelve los comprobantes («como quien paga una multa…»). Necesita la plata ahora. Infiere que su papá subió a avisar que vendía. Escucha sin rencor, lo devuelve en la moto, recibe los papeles sin condiciones y se queda al tinto sin prometer nada |
+| Julián | Quería la **bendición** de su hermano; tenía el negocio hablado con Efraín; ensartaba torcido y silbando; su aguja de mango tallado |
+| Don Efraín | Solo sabe lo de su casa: Julián subió a hablar antes de firmar y murió en la bajada. Papeles: hipoteca sin levantar y sucesión |

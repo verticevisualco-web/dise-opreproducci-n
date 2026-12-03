@@ -3,7 +3,7 @@
 > Fuente única de verdad. Solo se escribe aquí lo **aprobado**. Cada bloque indica estado y versión.
 
 ## Resumen vivo
-En Los Santos, Santander, Ramiro, tabacalero de 55 años, trabaja solo la finca que se niega a vender y guarda cargado el celular con el que, hace diez años, dejó sonar la última llamada de su hermano Julián, muerto esa noche en la vía al cañón. Cuando la hija de Julián, Lucía, duda si vender su mitad, el celular suena con el nombre del muerto. Es Lucía, que lo obliga a decir por primera vez lo que calló. Suspenso contenido, sin sobrenatural: culpa, lluvia, caney y silencio.
+En Los Santos, Santander, Ramiro, tabacalero de 55 años, guarda en una lata las llaves del portón y los papeles que su hermano Julián volvió a buscar la noche en que murió: esa noche no le abrió. Diez años después, Lucía, hija de Julián, necesita esos papeles para firmar la venta de su mitad y golpea el mismo portón. Ramiro abre, la sigue hasta la cruz de la curva y, a pedazos, cuenta lo que nunca dijo. Al amanecer le entrega los papeles sin condiciones, nombra por primera vez a su hermano y comparten un tinto frente al portón abierto. Drama de culpa y restitución, contenido y cálido; la venta queda abierta.
 
 ## Ficha de proyecto
 | Campo | Valor |
@@ -16,24 +16,29 @@ En Los Santos, Santander, Ramiro, tabacalero de 55 años, trabaja solo la finca 
 | Objetivo | Reconocimiento como Proyecto Nacional (Ley 814 de 2003) |
 | Restricciones | Los Santos: finca tabacalera, caney, vía al cañón · ~55 M COP |
 
-## 01 · Sinopsis y Premisa — `estado: aprobado` · `v2` · 2026-12-01 · aprobó: autor
-- **Logline:** Diez años después de dejar sonar la última llamada de su hermano, la noche en que este murió en la vía al cañón, un tabacalero de Los Santos que se niega a vender su finca recibe una llamada con el nombre de Julián en la pantalla.
-- **Pregunta dramática:** ¿Contestará Ramiro, esta vez, la pregunta que lleva diez años sin responder?
+## 01 · Sinopsis y Premisa — `estado: aprobado` · `v7` · 2026-12-03 · aprobó: autor
+- **Logline:** Diez años después de no abrirle el portón a su hermano la noche en que murió, un tabacalero de Los Santos oye, la víspera de que su sobrina firme la venta de la finca, que alguien golpea ese mismo portón.
+- **Pregunta dramática:** ¿Abrirá Ramiro, esta vez, lo que lleva diez años cerrado?
 - **Idea controladora:** La tierra deja de ser una carga solitaria cuando el silencio que la custodia se rompe.
-- **Motor dramático:** Ramiro · que la finca no se venda · Don Efraín / Lucía / la culpa · la mitad de la finca y el último vínculo con la familia de Julián · Lucía está por decidir
-- **Gancho / ironía:** El celular que Ramiro mantiene cargado diez años para una llamada que ya no puede llegar suena, y contestarlo lo obliga a decir lo que nunca dijo.
-- **Ángulo original:** Es como una historia de llamadas de un muerto, pero quien llama es la heredera, que usa la voz del pasado para decidir el futuro de la tierra.
-- **Tono:** suspenso de oído y de lluvia / no es historia de fantasmas / *La tierra y la sombra* / Ramiro y Lucía ensartan tabaco juntos al amanecer en el caney mientras el celular apagado queda en la lata.
-- **Sinopsis aprobada:** `01_sinopsis/final.md`
+- **Motor dramático:** Ramiro · que la finca no se venda · Don Efraín / Lucía / la culpa · la mitad de la finca y el último vínculo con la familia de Julián · Lucía firma mañana y necesita los papeles que él retuvo
+- **Gancho:** El hombre que guarda en una lata las llaves y los papeles que su hermano volvió a buscar la noche en que murió tiene que abrir el mismo portón para entregárselos a la hija que viene a vender.
+- **Ángulo:** Es como una historia de alguien que golpea a la puerta desde el pasado, pero quien golpea es la heredera, que necesita los mismos papeles que el muerto volvió a buscar.
+- **Tono:** drama de culpa y restitución; contenido hasta el clímax, cálido en el desenlace; sin melodrama
+- **Sinopsis aprobada (una página):** `01_sinopsis/final.md` · `Caney_sinopsis_v7.pdf`
 
-## 02 · Personajes — `estado: aprobado` · `v1` · 2026-12-01 · aprobó: autor
-- **Ramiro** (protagonista): quiere que la finca no se venda; necesita decir lo que calló. Mentira: «Lo que uno no dice, no se lo pueden quitar.»
-- **Lucía** (antagonista relacional): quiere saber por qué no contestó antes de decidir si vende; paga la línea de su papá.
-- **Julián** (pasado): quería vender para el estudio de Lucía; «Ábrame, que soy yo».
-- **Don Efraín**: ex tabacalero, vende lotes de recreo; manos limpias.
-- Espejo: Ramiro carga el celular / Lucía paga la línea. Documento de lectura: `02_personajes/Caney_personajes.pdf`.
+## 02 · Personajes — `estado: aprobado` · `v6` · 2026-12-03 · aprobó: autor
+- **Ramiro** (protagonista): no le abrió el portón a su hermano teniendo las llaves en la mano; guarda la llave y los papeles; paga el predial y gira a Lucía sin llamarla. Dice «Julián» por primera vez al final.
+- **Lucía** (antagonista relacional): necesita los papeles para vender; trae la caja de su papá; devuelve los comprobantes de los giros; escucha sin rencor.
+- **Julián** (recuerdo): quería la bendición de su hermano para vender; «¡Ábrame, que soy yo!»; ensartaba torcido y silbando.
+- **Don Efraín**: pragmático; solo sabe que Julián subió a hablar antes de firmar.
+- Documento de lectura: `02_personajes/Caney_personajes_v6.pdf`
 
-## 03 · Arquitectura de Historia — `estado: vacio` · `v—`
+## 03 · Arquitectura de Historia — `estado: aprobado` · `v6` · 2026-12-03 · aprobó: autor
+- **Forma:** minitrama, final abierto (la venta); ≈ 17:30 con créditos; 10 escenas.
+- **Anclajes:** incidente (E2, Efraín) · PP1 (E4, golpes en el portón) · recuerdo (E5) · punto medio (E6, abre el portón) · PP2 (E8, la cruz) · crisis y clímax (E9, la última conversación) · resolución (E10, el tinto con el portón abierto).
+- **Decisiones del autor:** nombre «Julián» en E10; el tinto (no la notaría); ficha de 15–18 min.
+- **Escaleta aprobada:** `03_historia/final.md` · `Caney_escaleta_v6_comentarios.pdf`
+- **Pendiente:** verificar con un notario los documentos (cancelación de hipoteca saldada, sucesión) para el término exacto.
 
 ## Registro de continuidad
 | Verificación | Resultado | Nota |
@@ -45,3 +50,6 @@ En Los Santos, Santander, Ramiro, tabacalero de 55 años, trabaja solo la finca 
 | 2026-12-01 | S01 | v1 | Sinopsis aprobada | autor |
 | 2026-12-01 | S01 | v2 | Sinopsis v2 aprobada (línea pagada) | autor |
 | 2026-12-01 | S02 | v1 | Personajes aprobados | autor |
+| 2026-12-03 | S01 | v7 | Sinopsis aprobada (premisa del portón; cuatro informes integrados) | autor |
+| 2026-12-03 | S02 | v6 | Personajes aprobados | autor |
+| 2026-12-03 | S03 | v6 | Escaleta aprobada; nombre en E10, tinto, ficha 15–18 | autor |
