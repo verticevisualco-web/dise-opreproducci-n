@@ -68,7 +68,7 @@
         ],
         "imagen_central": "Ramiro y Lucía ensartan tabaco juntos al amanecer en el caney mientras el celular apagado queda en la lata."
       },
-      "nota": "v5 en revisión: premisa del portón (segundo informe)"
+      "nota": "v6 en revisión (tercer informe)"
     },
     "s02_personajes": {
       "estado": "desactualizado",
@@ -123,12 +123,12 @@
         "negacion_de_la_negacion": "El autoengaño",
         "alcance_en_esta_obra": "Contradictorio"
       },
-      "nota": "v4 en revisión: sin teléfonos (segundo informe)"
+      "nota": "v5 en revisión (tercer informe)"
     },
     "s03_historia": {
       "estado": "en_revision",
-      "version": "v4",
-      "archivo": "03_historia/v4.md",
+      "version": "v5",
+      "archivo": "03_historia/v5.md",
       "puntuacion_gate": 4.9
     }
   },

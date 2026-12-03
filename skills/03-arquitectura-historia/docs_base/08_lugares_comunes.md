@@ -43,6 +43,16 @@ Esta lista **crece con cada prueba real**.
 | **Reconciliación prematura** | El cierre resuelve con un gesto idílico tras una herida larga | Distancia física elocuente; una posibilidad abierta, no resuelta |
 | **Flashback que solo confirma** | El recuerdo repite lo que ya dijo una escena anterior | Que el recuerdo aporte una ambigüedad moral nueva |
 
+## Hallados por el tercer informe externo (Caney v4)
+
+| Fallo | Síntoma | Alternativa |
+|---|---|---|
+| **Objeto imposible** | El personaje lleva la ropa con la que murió alguien en un accidente, con una libreta intacta en el bolsillo | Rastrear el origen físico de cada objeto: ¿dónde estuvo estos diez años? |
+| **Confesión instantánea** | Diez años de silencio se rompen en diez segundos ante una pregunta directa | Confesión por fricción: resistencia (excusa) → detonante (una injusticia que el personaje no tolera) → el hecho seco |
+| **Confesión que absuelve** | El personaje añade un dato noble ("la plata era pa' su estudio") que lo deja bien parado | Que confiese solo su propia falta, y por una razón ajena a sí mismo (limpiar el nombre de otro) |
+| **Llegada mágica al final** | De la confesión se pasa directo a una reunión en otro lugar | Dar respiración: separación, soledad, tiempo muerto, llegada inesperada |
+| **Producción que se puede falsear** | Alquilar vehículos o cerrar vías para un peligro que puede construirse fuera de campo | Luz, sonido, foley y agua a mano |
+
 ## Señales de alerta
 
 - El incidente incitador cae después del 25 % sin una trama secundaria que sostenga el interés.
@@ -62,4 +72,5 @@ Esta lista **crece con cada prueba real**.
 | 2026-12-01 | Caney | Recuerdo cronológico antes del gancho (brief) | Recuerdo dramatizado tras la primera llamada sin respuesta |
 | 2026-12-01 | Caney | Pinza ubicada en el Acto I | Pinza 1 = recuerdo (Acto II-a); escena 3 = siembra |
 | 2026-12-01 | Caney | Incidente en dos tiempos (escenas 2 y 4) | Declarado y unido por una siembra (escena 3) |
+| 2026-12-03 | Caney (tercer informe) | Ropa del muerto, confesión instantánea y absolutoria, llegada mágica, vehículo innecesario | Escaleta v5 |
 | 2026-12-02 | Caney (informe externo) | Mecanismo visible, emboscada, falso fantasma, confesión que psicoanaliza, antagonista sin necesidad material, reconciliación prematura, flashback que confirma | Ver tabla «Hallados por script doctoring externo»; escaleta v3 |

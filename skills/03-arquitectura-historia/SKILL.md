@@ -1,6 +1,6 @@
 ---
 name: arquitectura-historia
-version: 0.3.0
+version: 0.4.0
 estado: probada con caso real (Caney v1); pendiente de validar con el autor
 description: Convierte la sinopsis aprobada (S01) y el elenco aprobado (S02) en la arquitectura de la obra (forma, actos, puntos de giro, progresión, crisis, clímax y resolución) y la entrega como una escaleta escena por escena, con la función dramática y la función visual y sonora de cada bloque. Criterio construido sobre McKee (El guion) y Field (El manual del guionista). Úsala cuando haya premisa y personajes aprobados y haga falta decidir qué ocurre, en qué orden, con qué ritmo y por qué, antes del guion literario.
 depende_de: [ficha_proyecto, s01_sinopsis, s02_personajes]

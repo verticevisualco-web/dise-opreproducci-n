@@ -19,3 +19,6 @@
 | 2026-12-03 | S03 | v4 | Segundo informe: del teléfono al portón (golpes, llaves, papeles, libreta); camión veredal; Ramiro entrega los papeles; Lucía pregunta en vez de acusar | Gate 4,9 · 21/21 | pendiente |
 | 2026-12-03 | S01 | v5 | Nueva premisa del portón; logline, gancho y ángulo nuevos; una página (24 líneas) | Gate 4,9 | pendiente |
 | 2026-12-03 | S02 | v4 | Objetos y rituales sin teléfonos | — | pendiente |
+| 2026-12-03 | S03 | v5 | Tercer informe: caja de Bucaramanga (no la chaqueta del muerto), camión fuera de campo, confesión en tres tiempos sin el estudio, partida de Lucía y espera al amanecer | Gate 4,9 · 21/21 | pendiente |
+| 2026-12-03 | S01 | v6 | Sinopsis alineada; una página (23 líneas) | — | pendiente |
+| 2026-12-03 | S02 | v5 | Personajes alineados | — | pendiente |

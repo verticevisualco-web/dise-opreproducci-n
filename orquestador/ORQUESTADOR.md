@@ -78,6 +78,20 @@ Reglas:
 
 Resultado posible por verificación: `OK`, `TENSIÓN` (aceptable pero anotada), `CONTRADICCIÓN` (bloquea).
 
+## 5b. Lectura externa (lección de *Caney*)
+
+En *Caney*, la escaleta puntuó 4,8–4,9 en la autoevaluación de las versiones v2, v3 y v4, y en cada una un informe externo de script doctoring encontró fallos reales:
+- mecanismo visible;
+- dispositivo inverosímil;
+- objetos imposibles, como la ropa del muerto;
+- confesiones precipitadas;
+- contradicciones internas.
+
+Por eso:
+- **la autoevaluación es necesaria, pero no suficiente.** Antes de aprobar una S03 para guion literario, el Orquestador **recomienda una lectura externa** (humana o de otro modelo con otra instrucción) y la integra con el mismo método: tabla nota → decisión → cómo se aplica → corrección de lógica si la nota la necesita;
+- **las notas externas también se verifican.** Los tres informes de *Caney* traían al menos una contradicción o un hueco de lógica en sus propias propuestas, y se corrigieron antes de aplicarlas;
+- **una puntuación de 5,0 en todos los criterios se trata como una señal de alerta**, no como un logro.
+
 ## 6. Gestión de estado y versiones
 
 - Cada entregable se guarda en `proyectos/<slug>/<NN_skill>/vN.md`. Nunca se sobrescribe una versión.
