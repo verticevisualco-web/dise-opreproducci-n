@@ -1,6 +1,6 @@
 ---
 name: sinopsis-premisa
-version: 0.4.0
+version: 0.5.0
 estado: especificada — pendiente de prueba con caso real
 description: Transforma una chispa, tema o brief en el núcleo dramático de un proyecto audiovisual (premisa, conflicto central, apuesta, ángulo original y tono) y entrega logline, sinopsis corta, sinopsis larga y declaración de tono con estándar de festival o producción comercial. Úsala cuando haya una idea inicial y una Ficha de Proyecto, antes de desarrollar personajes o estructura.
 depende_de: [ficha_proyecto]

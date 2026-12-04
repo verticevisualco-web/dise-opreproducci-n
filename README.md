@@ -43,7 +43,7 @@ Sistema modular para desarrollar proyectos audiovisuales (cortos de festival, pi
 
 | # | Skill | Estado |
 |---|---|---|
-| 01 | Sinopsis y Premisa | **v0.4 — probada con *El que contesta* y *Caney*; añade la verificación de verosimilitud** |
+| 01 | Sinopsis y Premisa | **v0.5 — probada con *El que contesta* y *Caney*; añade verosimilitud, la sinopsis general y el traslado de mundo** |
 | 02 | Diseño de Personajes | **v0.2 — especificada y probada con *Caney* (v1 en revisión)** |
 | 03 | Arquitectura de Historia | **v0.4 — probada con *Caney* (v7 aprobada como final) y con cuatro informes externos** |
 

@@ -17,7 +17,7 @@ version: v1
 - **Objetivo / destino:** Solicitud de Reconocimiento como Proyecto Nacional ante el Ministerio de las Culturas (Ley 814 de 2003).
 
 ## Restricciones de producción
-- Locaciones: Los Santos, Santander: finca tabacalera, caney de secado y vía al cañón del Chicamocha.
+- Locaciones: zona rural de Barbosa, sur de Santander (hoya del río Suárez): finca de caña panelera con trapiche, casa con portón y una curva de la carretera que baja al pueblo. *(Cambio del autor, 2026-12-04; antes: Los Santos, tabaco.)*
 - Presupuesto: aprox. 55 millones COP.
 - Reparto: Ramiro, Julián (solo en la escena del pasado), Lucía y Don Efraín.
 
@@ -25,7 +25,9 @@ version: v1
 - Una página a doble espacio.
 - Tercera persona, tiempo presente.
 - Historia completa, incluido el final.
-- Destacar el contexto santandereano: el tabaco, Los Santos y el cañón.
+- Destacar el contexto del sur de Santander: la caña panelera, el trapiche, la crisis de la panela y Barbosa.
+- Título: *Caney* ya no corresponde; provisional *Trapiche* (pendiente del autor).
+- Sinopsis larga: en lenguaje general, que la entienda cualquier persona (pedido del autor, 2026-12-04).
 - Lenguaje claro y visual, sin adjetivos de promoción.
 
 ## No negociables del autor

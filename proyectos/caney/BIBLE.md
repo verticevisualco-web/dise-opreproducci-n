@@ -1,5 +1,7 @@
 # Project Bible — Caney
 
+> **En revisión (2026-12-04, no aprobado):** traslado a la zona rural de Barbosa (caña panelera, trapiche) y título provisional *Trapiche*. Propuestas: `01_sinopsis/v9.md`, `02_personajes/v8.md`, `03_historia/v8.md`. Lo aprobado abajo sigue en Los Santos hasta que el autor apruebe.
+
 > Fuente única de verdad. Solo se escribe aquí lo **aprobado**. Cada bloque indica estado y versión.
 
 ## Resumen vivo

@@ -49,6 +49,12 @@ Esta lista **crece con cada prueba real**: cuando una iteración revele un clich
 | **Dispositivo parchado** | *Caney*: una línea prepago "recuperada" diez años después → parche 1: "la siguió pagando" → parche 2: dos líneas pagadas diez años. Lo detectó un informe externo. | **Si un dispositivo necesita dos parches, se reemplaza** por un objeto del mundo de los personajes (en *Caney*: el portón, las llaves, los papeles, la libreta) |
 | **Tecnología fría en un mundo táctil** | *Caney*: el teléfono frente al tabaco, el papel y la tierra | Preferir objetos de oficio, que además cargan memoria y exigen acción física |
 
+## Fallos de legibilidad hallados en pruebas reales
+| Fallo | Caso | Alternativa |
+|---|---|---|
+| **Sinopsis de trámite** | *Caney* v8: la sinopsis explicaba hipotecas, sucesiones, comprobantes de giros y una nota; el autor pidió una versión que entendiera cualquier persona | Contar **qué pasa y por qué**, no **cómo funciona**: el mecanismo (papeles, trámites, objetos-dispositivo) se queda en la escaleta. Test: ¿un lector sin contexto legal o regional la entiende en una lectura? |
+| **Mundo trasladado a medias** | *Caney* → Barbosa: cambiar el lugar sin cambiar el oficio, los objetos y los rituales (la aguja de tabaco, la ruana, el tinto) | Traducir cada objeto y gesto al nuevo oficio, conservando su función dramática (aguja → remellón; tinto → aguapanela) |
+
 ## Señales de alerta (no prohibidas, pero exigen revisión)
 - Más de dos personajes con arco en un corto de < 10 min.
 - Mundo que necesita más de una frase de explicación en un formato breve.
@@ -60,3 +66,4 @@ Esta lista **crece con cada prueba real**: cuando una iteración revele un clich
 | Fecha | Proyecto | Cliché detectado | Alternativa adoptada |
 |---|---|---|---|
 | 2026-12-03 | Caney | Dispositivo telefónico parchado dos veces | Reemplazo por el portón, las llaves y los papeles |
+| 2026-12-04 | Caney / Trapiche | Sinopsis de trámite; mundo trasladado a medias | Sinopsis general; tabla de traducción de objetos y oficio |
