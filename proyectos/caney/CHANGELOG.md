@@ -35,3 +35,4 @@
 | 2026-12-23 | S03 | v9 | Cuatro años (no diez); final: papeles y nombre en el portón, Lucía se va sin prometer, Ramiro solo con la aguapanela y una hoja abierta; campo en crisis pero vivo (asociación, mano vuelta, Efraín con razón en los números) | Gate 4,7 | pendiente |
 | 2026-12-23 | S02 | v9 | Ramiro defiende un oficio, no una nostalgia; Lucía no desprecia la tierra; cuatro años | — | pendiente |
 | 2026-12-23 | S01 | v10 | Sinopsis general con el nuevo final y cuatro años; una página (318 palabras) | Gate 4,9 | pendiente |
+| 2026-12-23 | S03 | literaria v10 | Escaleta literaria descriptiva: herencia de la mamá como origen de la pelea; Julián en Tunja, de vacaciones en diciembre; dos tiempos por dirección de arte (pesebre, almanaque detenido, silla del papá); tres cuadros de la familia | — | pendiente |
