@@ -36,3 +36,4 @@
 | 2026-12-23 | S02 | v9 | Ramiro defiende un oficio, no una nostalgia; Lucía no desprecia la tierra; cuatro años | — | pendiente |
 | 2026-12-23 | S01 | v10 | Sinopsis general con el nuevo final y cuatro años; una página (318 palabras) | Gate 4,9 | pendiente |
 | 2026-12-23 | S03 | literaria v10 | Escaleta literaria descriptiva: herencia de la mamá como origen de la pelea; Julián en Tunja, de vacaciones en diciembre; dos tiempos por dirección de arte (pesebre, almanaque detenido, silla del papá); tres cuadros de la familia | — | pendiente |
+| 2026-12-23 | S03 | literaria v11 | La muerte del papá desata la herencia; pelea en la novena («No han pasado los nueve días y usted ya quiere vender»); promesa de compraventa; sin placa de ciudad (calcomanía del taller) | — | pendiente |
