@@ -32,3 +32,6 @@
 | 2026-12-04 | S03 | v8 | Traslado a Barbosa: caña panelera y trapiche; remellón (antes aguja); aguapanela (antes tinto); Lucía en Tunja; estructura de v7 intacta | Gate 4,7 | pendiente |
 | 2026-12-04 | S02 | v8 | Personajes trasladados a Barbosa (panelero; Efraín compra fincas cañeras para potreros) | — | pendiente |
 | 2026-12-04 | S01 | v9 | Sinopsis general para cualquier lector (289 palabras, sin trámites ni citas), en Barbosa; título provisional *Trapiche* | Gate 4,9 | pendiente |
+| 2026-12-23 | S03 | v9 | Cuatro años (no diez); final: papeles y nombre en el portón, Lucía se va sin prometer, Ramiro solo con la aguapanela y una hoja abierta; campo en crisis pero vivo (asociación, mano vuelta, Efraín con razón en los números) | Gate 4,7 | pendiente |
+| 2026-12-23 | S02 | v9 | Ramiro defiende un oficio, no una nostalgia; Lucía no desprecia la tierra; cuatro años | — | pendiente |
+| 2026-12-23 | S01 | v10 | Sinopsis general con el nuevo final y cuatro años; una página (318 palabras) | Gate 4,9 | pendiente |

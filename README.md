@@ -45,7 +45,7 @@ Sistema modular para desarrollar proyectos audiovisuales (cortos de festival, pi
 |---|---|---|
 | 01 | Sinopsis y Premisa | **v0.5 — probada con *El que contesta* y *Caney*; añade verosimilitud, la sinopsis general y el traslado de mundo** |
 | 02 | Diseño de Personajes | **v0.2 — especificada y probada con *Caney* (v1 en revisión)** |
-| 03 | Arquitectura de Historia | **v0.4 — probada con *Caney* (v7 aprobada como final) y con cuatro informes externos** |
+| 03 | Arquitectura de Historia | **v0.5 — probada con *Caney/Trapiche* (v9 en revisión) y con cuatro informes externos; añade el final con cierre de arco y el tiempo dramático** |
 
 ## Ciclo de construcción de cada skill
 

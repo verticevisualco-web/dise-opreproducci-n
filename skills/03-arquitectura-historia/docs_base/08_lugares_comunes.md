@@ -53,6 +53,14 @@ Esta lista **crece con cada prueba real**.
 | **Llegada mágica al final** | De la confesión se pasa directo a una reunión en otro lugar | Dar respiración: separación, soledad, tiempo muerto, llegada inesperada |
 | **Producción que se puede falsear** | Alquilar vehículos o cerrar vías para un peligro que puede construirse fuera de campo | Luz, sonido, foley y agua a mano |
 
+## Hallados por el autor (Caney / Trapiche v8)
+
+| Fallo | Síntoma | Alternativa |
+|---|---|---|
+| **Final que lo resuelve todo** | Tras la confesión, la reconciliación, la compañía y el futuro quedan resueltos en una sola escena | Cerrar el **arco interno** del protagonista (lo que depende de él) y dejar abierto lo que depende de otros. Una imagen que muestre las dos cosas a la vez (en *Trapiche*: el portón con una hoja abierta y otra cerrada) |
+| **El campo como nostalgia** | Quien se queda en el campo lo hace solo por memoria o terquedad; el relato insinúa que la tierra ya no sirve | Dar a la defensa de la tierra una razón de oficio y de comunidad (asociación, mano vuelta); que el antagonista tenga razón en los números; que el final muestre el trabajo que sigue |
+| **Tiempo dramático inverosímil** | Un conflicto familiar se sostiene intacto durante diez años y se resuelve en una noche | Medir el tiempo según lo que tarda la herida en enquistarse sin volverse irrecuperable (en *Trapiche*: cuatro años) y ajustar edades, deudas y rutinas a esa cifra |
+
 ## Señales de alerta
 
 - El incidente incitador cae después del 25 % sin una trama secundaria que sostenga el interés.
@@ -73,4 +81,5 @@ Esta lista **crece con cada prueba real**.
 | 2026-12-01 | Caney | Pinza ubicada en el Acto I | Pinza 1 = recuerdo (Acto II-a); escena 3 = siembra |
 | 2026-12-01 | Caney | Incidente en dos tiempos (escenas 2 y 4) | Declarado y unido por una siembra (escena 3) |
 | 2026-12-03 | Caney (tercer informe) | Ropa del muerto, confesión instantánea y absolutoria, llegada mágica, vehículo innecesario | Escaleta v5 |
+| 2026-12-23 | Caney / Trapiche (autor) | Final que lo resuelve todo, campo como nostalgia, diez años inverosímiles | Escaleta v9 |
 | 2026-12-02 | Caney (informe externo) | Mecanismo visible, emboscada, falso fantasma, confesión que psicoanaliza, antagonista sin necesidad material, reconciliación prematura, flashback que confirma | Ver tabla «Hallados por script doctoring externo»; escaleta v3 |
